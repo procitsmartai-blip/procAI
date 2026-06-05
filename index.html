@@ -415,6 +415,97 @@
   [data-theme="light"] .s5leg { background: #fff !important; border-color: #dde3ec !important; }
   [data-theme="light"] .s5legi { color: #3a4a5a !important; }
 
+
+  /* ── Level 1: Tech Stack + Bridge ───────────────────────── */
+  .lv1-intro { font-size:15px; color:var(--text2); line-height:1.7; margin-bottom:24px; }
+  .lv1-intro strong { color:var(--text); }
+
+  /* STACK */
+  .lv1-stack { display:flex; flex-direction:column; gap:0; margin-bottom:28px; }
+  .lv1-layer {
+    display:flex; align-items:stretch; border-radius:0; cursor:pointer;
+    transition:filter .18s; position:relative; overflow:hidden;
+  }
+  .lv1-layer:first-child { border-radius:12px 12px 0 0; }
+  .lv1-layer:last-child  { border-radius:0 0 12px 12px; }
+  .lv1-layer:hover { filter:brightness(1.12); }
+  .lv1-layer-icon { width:52px; min-width:52px; display:flex; align-items:center; justify-content:center; font-size:22px; }
+  .lv1-layer-body { flex:1; padding:14px 16px; }
+  .lv1-layer-era  { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; opacity:.6; margin-bottom:2px; }
+  .lv1-layer-name { font-size:16px; font-weight:900; margin-bottom:4px; }
+  .lv1-layer-desc { font-size:13px; line-height:1.5; opacity:.82; }
+  .lv1-layer-expand { display:none; margin-top:10px; padding-top:10px; border-top:1px solid rgba(255,255,255,.1); font-size:13px; line-height:1.6; opacity:.75; }
+  .lv1-layer.open .lv1-layer-expand { display:block; }
+  .lv1-layer-chevron { display:flex; align-items:center; padding-right:14px; font-size:12px; opacity:.4; transition:transform .2s; }
+  .lv1-layer.open .lv1-layer-chevron { transform:rotate(180deg); }
+
+  /* Stack layer colours */
+  .lv1-l5 { background:#0a2535; border:1px solid #00c6ff; border-bottom:none; }
+  .lv1-l5 .lv1-layer-name { color:#00c6ff; }
+  .lv1-l4 { background:#0d1f35; border:1px solid #378ADD; border-bottom:none; }
+  .lv1-l4 .lv1-layer-name { color:#85B7EB; }
+  .lv1-l3 { background:#1a1530; border:1px solid #7F77DD; border-bottom:none; }
+  .lv1-l3 .lv1-layer-name { color:#AFA9EC; }
+  .lv1-l2 { background:#1c1003; border:1px solid #EF9F27; border-bottom:none; }
+  .lv1-l2 .lv1-layer-name { color:#FAC775; }
+  .lv1-l1 { background:#0d2e22; border:1px solid #1D9E75; }
+  .lv1-l1 .lv1-layer-name { color:#5DCAA5; }
+
+  /* BRIDGE */
+  .lv1-bridge { display:flex; flex-direction:column; align-items:center; margin:24px 0 28px; gap:0; }
+  .lv1-bridge-arrow { font-size:20px; color:var(--text3); margin:4px 0; }
+  .lv1-bridge-box {
+    width:100%; max-width:480px; text-align:center;
+    padding:14px 20px; border-radius:12px;
+    background:var(--bg2); border:1.5px solid var(--border2);
+  }
+  .lv1-bridge-box-title { font-size:18px; font-weight:900; color:var(--text); margin-bottom:5px; }
+  .lv1-bridge-box-sub   { font-size:13px; color:var(--text2); line-height:1.55; }
+  .lv1-bridge-tools { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; width:100%; margin-top:6px; }
+  .lv1-tool-pill {
+    padding:12px 10px; border-radius:10px; text-align:center;
+    border:1.5px solid; cursor:default; transition:transform .18s, box-shadow .18s;
+  }
+  .lv1-tool-pill:hover { transform:translateY(-3px); box-shadow:0 6px 20px var(--pill-glow); }
+  .lv1-tool-pill-icon  { font-size:20px; margin-bottom:6px; }
+  .lv1-tool-pill-name  { font-size:14px; font-weight:900; margin-bottom:3px; }
+  .lv1-tool-pill-made  { font-size:11px; opacity:.6; margin-bottom:5px; }
+  .lv1-tool-pill-best  { font-size:11px; line-height:1.4; opacity:.8; }
+  .lv1-tp-gpt    { background:#0d1f35; border-color:#378ADD; color:#85B7EB; --pill-glow:rgba(55,138,221,.25); }
+  .lv1-tp-claude { background:#0a2535; border-color:#00c6ff; color:#5DCAA5; --pill-glow:rgba(0,198,255,.25); }
+  .lv1-tp-cop    { background:#1a1530; border-color:#7F77DD; color:#AFA9EC; --pill-glow:rgba(127,119,221,.25); }
+  .lv1-tp-gem    { background:#1c1003; border-color:#EF9F27; color:#FAC775; --pill-glow:rgba(239,159,39,.25); }
+  .lv1-bridge-punchline {
+    margin-top:14px; width:100%; padding:14px 18px; border-radius:10px;
+    background:var(--bg2); border-left:3px solid var(--teal);
+    font-size:14px; color:var(--text2); line-height:1.65; font-style:italic;
+  }
+  @media(max-width:600px) { .lv1-bridge-tools { grid-template-columns:repeat(2,1fr); } }
+  /* light mode */
+  [data-theme="light"] .lv1-l5 { background:#e8f7fd; }
+  [data-theme="light"] .lv1-l4 { background:#eaf2fb; }
+  [data-theme="light"] .lv1-l3 { background:#f0eefb; }
+  [data-theme="light"] .lv1-l2 { background:#fdf5e6; }
+  [data-theme="light"] .lv1-l1 { background:#e8f7f1; }
+  [data-theme="light"] .lv1-layer-expand { border-color:rgba(0,0,0,.1); color:#2a3040; }
+
+
+  /* ── Daily use cases grid ──────────────────────────── */
+  .daily-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin-bottom:24px; }
+  .daily-card {
+    background:var(--bg2); border:1px solid var(--border); border-radius:12px;
+    padding:16px; transition:border-color .18s, background .18s;
+  }
+  .daily-card:hover { border-color:var(--border2); background:var(--bg3); }
+  .daily-icon  { font-size:24px; margin-bottom:8px; }
+  .daily-title { font-size:14px; font-weight:900; color:var(--text); margin-bottom:5px; }
+  .daily-desc  { font-size:13px; color:var(--text2); line-height:1.55; }
+  .daily-tags  { display:flex; flex-wrap:wrap; gap:5px; margin-top:9px; }
+  .daily-tag   { font-size:11px; padding:2px 8px; border-radius:8px; background:var(--bg3); color:var(--text3); border:1px solid var(--border); }
+
+
+  .ov-row.lv5{background:#1a0a2a;border-color:#a78bfa}.ov-row.lv5 .ov-num{background:#7F77DD}.ov-row.lv5 .ov-title{color:#CECBF6}.ov-row.lv5 .ov-desc{color:#AFA9EC}.ov-row.lv5 .ov-tag{background:#3d2d80;color:#CECBF6}
+
 </style>
 </head>
 <body>
@@ -458,27 +549,134 @@
       <div class="ov-row lv3" onclick="switchTab('orch')"><div class="ov-num">3</div><div class="ov-body"><div class="ov-title">Orchestration — AI team working in parallel</div><div class="ov-desc">Multiple specialised agents coordinated by a supervisor. Human approves at the gate.</div></div><div class="ov-tag">Multi-agent</div></div>
       <div class="ov-arrow">↓</div>
       <div class="ov-row lv4" onclick="switchTab('mvp')"><div class="ov-num">4</div><div class="ov-body"><div class="ov-title">Procurement MVP — full S2P automation</div><div class="ov-desc">PR creation → SOCO filter → sourcing → award → PO → expediting. Prioritised by business impact.</div></div><div class="ov-tag">Priority build</div></div>
+      <div class="ov-arrow">↓</div>
+      <div class="ov-row lv5" onclick="switchTab('s5')"><div class="ov-num">5</div><div class="ov-body"><div class="ov-title">Next-Gen Procurement — AI-native S2P</div><div class="ov-desc">Sourcing &amp; Tagging · PO automation · Spend Analysis · SMT · CMT. The fully autonomous procurement future.</div></div><div class="ov-tag">Next-Gen</div></div>
     </div>
 
     <!-- BASICS -->
     <div class="section" id="tab-basics">
       <div class="section-title">Level 1 · AI Basics</div>
-      <div class="section-desc">AI works like a brilliant colleague — paste text or ask a question, and it responds instantly. No system integration, no setup needed.</div>
-      <div class="sec-label" style="margin-top:0;">Quick comparison table</div>
+      <div class="section-desc">Understanding AI from the ground up — the technology behind it, the tools available today, and how to put them to work.</div>
+
+      <!-- ── What is AI? ─────────────────────────────────── -->
+      <div class="lv1-intro">
+        AI didn't appear overnight. It's the result of <strong>30 years of technology stacking up</strong> — each layer making the next one possible. We're now at the point where all those layers work together simultaneously. Click each layer to learn more.
+      </div>
+
+      <!-- TECH STACK -->
+      <div class="lv1-stack">
+
+        <div class="lv1-layer lv1-l5" onclick="lv1tog(this)">
+          <div class="lv1-layer-icon">🤖</div>
+          <div class="lv1-layer-body">
+            <div class="lv1-layer-era">2020s — Now</div>
+            <div class="lv1-layer-name">AI &amp; Generative AI</div>
+            <div class="lv1-layer-desc">Reads, writes, reasons — and acts on your behalf.</div>
+            <div class="lv1-layer-expand">This is where we are today. AI can draft emails, analyse contracts, compare vendors, summarise 100-page documents, and increasingly — take actions in your systems. It's not just answering questions; it's doing work.</div>
+          </div>
+          <div class="lv1-layer-chevron">▼</div>
+        </div>
+
+        <div class="lv1-layer lv1-l4" onclick="lv1tog(this)">
+          <div class="lv1-layer-icon">🧠</div>
+          <div class="lv1-layer-body">
+            <div class="lv1-layer-era">2010s</div>
+            <div class="lv1-layer-name">Machine Learning &amp; Neural Networks</div>
+            <div class="lv1-layer-desc">Computers learned to spot patterns humans would miss.</div>
+            <div class="lv1-layer-expand">Instead of programming rules, we started feeding computers data and letting them figure out the patterns themselves. Neural networks — loosely inspired by the human brain — enabled breakthroughs in image recognition, language, and decision-making.</div>
+          </div>
+          <div class="lv1-layer-chevron">▼</div>
+        </div>
+
+        <div class="lv1-layer lv1-l3" onclick="lv1tog(this)">
+          <div class="lv1-layer-icon">📦</div>
+          <div class="lv1-layer-body">
+            <div class="lv1-layer-era">2000s</div>
+            <div class="lv1-layer-name">Big Data</div>
+            <div class="lv1-layer-desc">We could finally handle millions of data points at once.</div>
+            <div class="lv1-layer-expand">The internet was generating vast amounts of data — clicks, transactions, documents, messages. Big Data technologies (Hadoop, Spark) made it possible to store, move, and process all of it. Without this layer, AI would have nothing to learn from.</div>
+          </div>
+          <div class="lv1-layer-chevron">▼</div>
+        </div>
+
+        <div class="lv1-layer lv1-l2" onclick="lv1tog(this)">
+          <div class="lv1-layer-icon">☁️</div>
+          <div class="lv1-layer-body">
+            <div class="lv1-layer-era">2000s</div>
+            <div class="lv1-layer-name">Cloud Computing</div>
+            <div class="lv1-layer-desc">Processing power became cheap enough for anyone to use.</div>
+            <div class="lv1-layer-expand">Training an AI model requires enormous computing power. Cloud platforms (AWS, Azure, Google Cloud) made that power available on demand — no need to own a supercomputer. This democratised AI development and made it possible for companies of any size to use it.</div>
+          </div>
+          <div class="lv1-layer-chevron">▼</div>
+        </div>
+
+        <div class="lv1-layer lv1-l1" onclick="lv1tog(this)">
+          <div class="lv1-layer-icon">🗄️</div>
+          <div class="lv1-layer-body">
+            <div class="lv1-layer-era">1990s</div>
+            <div class="lv1-layer-name">Databases &amp; The Internet</div>
+            <div class="lv1-layer-desc">We started capturing everything digitally.</div>
+            <div class="lv1-layer-expand">Before AI could learn from data, that data had to exist in digital form. The internet and enterprise databases meant that every transaction, document, and interaction started leaving a digital trail — the raw material that would eventually train AI systems.</div>
+          </div>
+          <div class="lv1-layer-chevron">▼</div>
+        </div>
+
+      </div>
+
+      <!-- BRIDGE -->
+      <div class="sec-label">From technology to tools — what's available today</div>
+      <div class="lv1-bridge">
+        <div class="lv1-bridge-box">
+          <div class="lv1-bridge-box-title">⚡ Large Language Model (LLM)</div>
+          <div class="lv1-bridge-box-sub">All modern AI tools share the same engine — an LLM trained on billions of documents. It learned language, logic, and reasoning by reading more text than any human ever could.</div>
+        </div>
+        <div class="lv1-bridge-arrow">↓</div>
+        <div class="lv1-bridge-tools">
+          <div class="lv1-tool-pill lv1-tp-gpt">
+            <div class="lv1-tool-pill-icon">🟢</div>
+            <div class="lv1-tool-pill-name">ChatGPT</div>
+            <div class="lv1-tool-pill-made">by OpenAI</div>
+            <div class="lv1-tool-pill-best">Most versatile · largest plugin ecosystem</div>
+          </div>
+          <div class="lv1-tool-pill lv1-tp-claude">
+            <div class="lv1-tool-pill-icon">🔵</div>
+            <div class="lv1-tool-pill-name">Claude</div>
+            <div class="lv1-tool-pill-made">by Anthropic</div>
+            <div class="lv1-tool-pill-best">Long docs · precise reasoning · most honest</div>
+          </div>
+          <div class="lv1-tool-pill lv1-tp-cop">
+            <div class="lv1-tool-pill-icon">🟣</div>
+            <div class="lv1-tool-pill-name">Copilot</div>
+            <div class="lv1-tool-pill-made">by Microsoft</div>
+            <div class="lv1-tool-pill-best">Already in Office · Teams · Outlook · Excel</div>
+          </div>
+          <div class="lv1-tool-pill lv1-tp-gem">
+            <div class="lv1-tool-pill-icon">🟡</div>
+            <div class="lv1-tool-pill-name">Gemini</div>
+            <div class="lv1-tool-pill-made">by Google</div>
+            <div class="lv1-tool-pill-best">Search-integrated · Google Workspace native</div>
+          </div>
+        </div>
+        <div class="lv1-bridge-punchline">
+          "The tech stack is the kitchen. LLMs are the recipe. GPT, Claude, Copilot, Gemini — those are the restaurants. Same ingredients, different chefs, different menus. You don't need to choose forever — use the right tool for the right task."
+        </div>
+      </div>
+
+      <div class="sec-label">Quick comparison — strengths at a glance</div>
       <div class="cmp-wrap">
         <table class="cmp-table">
-          <thead><tr><th></th><th>ChatGPT</th><th>Claude</th><th>MS Copilot</th></tr></thead>
+          <thead><tr><th></th><th>ChatGPT</th><th>Claude</th><th>MS Copilot</th><th>Gemini</th></tr></thead>
           <tbody>
-            <tr><td>Writing Quality</td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Decent</span></td></tr>
-            <tr><td>Long Documents</td><td><span class="rating r-ok">⚠️ OK</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ OK</span></td></tr>
-            <tr><td>Contract Review</td><td><span class="rating r-ok">⚠️ Limited</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Limited</span></td></tr>
-            <tr><td>Vendor Comparison</td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-good">✅ Strong</span></td><td><span class="rating r-ok">⚠️ OK</span></td></tr>
-            <tr><td>Email &amp; Comms</td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-good">✅ Good</span></td></tr>
-            <tr><td>M365 Integration</td><td><span class="rating r-no">❌</span></td><td><span class="rating r-no">❌</span></td><td><span class="rating r-best">✅✅ Best</span></td></tr>
-            <tr><td>SAP / Coupa Integration</td><td><span class="rating r-ok">⚠️ Via API</span></td><td><span class="rating r-ok">⚠️ Via API</span></td><td><span class="rating r-ok">⚠️ Via API</span></td></tr>
-            <tr><td>Ecosystem / Plugins</td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Growing</span></td><td><span class="rating r-good">✅ Good</span></td></tr>
-            <tr><td>Honesty / Safety</td><td><span class="rating r-ok">⚠️ Sycophantic</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ OK</span></td></tr>
-            <tr><td>Fee</td><td><span class="rating r-ok">⚠️ ~$20/mo</span></td><td><span class="rating r-ok">⚠️ ~$20/mo</span></td><td><span class="rating r-ok">⚠️ ~$30/user/mo</span></td></tr>
+            <tr><td>Writing Quality</td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Decent</span></td><td><span class="rating r-good">✅ Good</span></td></tr>
+            <tr><td>Long Documents</td><td><span class="rating r-ok">⚠️ OK</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ OK</span></td><td><span class="rating r-ok">⚠️ OK</span></td></tr>
+            <tr><td>Contract Review</td><td><span class="rating r-ok">⚠️ Limited</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Limited</span></td><td><span class="rating r-ok">⚠️ Limited</span></td></tr>
+            <tr><td>Vendor Comparison</td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-good">✅ Strong</span></td><td><span class="rating r-ok">⚠️ OK</span></td><td><span class="rating r-good">✅ Strong</span></td></tr>
+            <tr><td>Email &amp; Comms</td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-good">✅ Good</span></td></tr>
+            <tr><td>M365 Integration</td><td><span class="rating r-no">❌</span></td><td><span class="rating r-no">❌</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-no">❌</span></td></tr>
+            <tr><td>SAP / Coupa Integration</td><td><span class="rating r-ok">⚠️ Via API</span></td><td><span class="rating r-ok">⚠️ Via API</span></td><td><span class="rating r-ok">⚠️ Via API</span></td><td><span class="rating r-ok">⚠️ Via API</span></td></tr>
+            <tr><td>Ecosystem / Plugins</td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ Growing</span></td><td><span class="rating r-good">✅ Good</span></td><td><span class="rating r-good">✅ Good</span></td></tr>
+            <tr><td>Honesty / Safety</td><td><span class="rating r-ok">⚠️ Sycophantic</span></td><td><span class="rating r-best">✅✅ Best</span></td><td><span class="rating r-ok">⚠️ OK</span></td><td><span class="rating r-ok">⚠️ OK</span></td></tr>
+            <tr><td>Fee</td><td><span class="rating r-ok">⚠️ ~$20/mo</span></td><td><span class="rating r-ok">⚠️ ~$20/mo</span></td><td><span class="rating r-ok">⚠️ ~$30/user/mo</span></td><td><span class="rating r-ok">⚠️ Free / ~$20/mo</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -487,6 +685,67 @@
         <div class="tool-card"><div class="tool-name">ChatGPT</div><div class="tool-vendor">by OpenAI</div><div class="cat-block"><div class="cat-label">Best use for</div><div class="cat-content">Vendor comparisons, structured summaries, general writing tasks, and quick Q&amp;A — great starting point for teams new to AI.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Strengths</div><ul class="pro-list"><li><span class="dot dot-pro">✓</span>Most widely known — easiest management buy-in</li><li><span class="dot dot-pro">✓</span>Strong for comparisons, summaries, and drafting</li><li><span class="dot dot-pro">✓</span>Rich plugin / GPT store ecosystem</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Limitations</div><ul class="con-list"><li><span class="dot dot-con">✗</span>Can state incorrect numbers confidently — always verify</li><li><span class="dot dot-con">✗</span>No native Microsoft/SAP integration without custom build</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Integration &amp; plugins</div><div class="cat-content">GPT store with 1000+ plugins. Custom GPTs buildable without coding. API available.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Fee</div><div class="cat-content"><span class="fee-tag">Paid</span> &nbsp; Free tier available · Plus from ~$20/month · Team plans available</div></div></div>
         <div class="tool-card"><div class="tool-name">Claude</div><div class="tool-vendor">by Anthropic</div><div class="cat-block"><div class="cat-label">Best use for</div><div class="cat-content">Long document analysis, contract review, complex reasoning, precise Q&amp;A over large procurement files.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Strengths</div><ul class="pro-list"><li><span class="dot dot-pro">✓</span>Reads full contracts (100+ pages) in one go</li><li><span class="dot dot-pro">✓</span>Very precise — rarely hallucinates facts or figures</li><li><span class="dot dot-pro">✓</span>Best for complex reasoning and multi-step analysis</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Limitations</div><ul class="con-list"><li><span class="dot dot-con">✗</span>No native Microsoft / SAP integration</li><li><span class="dot dot-con">✗</span>Separate login — not embedded in daily workflow</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Integration &amp; plugins</div><div class="cat-content">API available for custom integration. No out-of-the-box Microsoft/Google connector.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Fee</div><div class="cat-content"><span class="fee-tag">Paid</span> &nbsp; Free tier limited · Pro from ~$20/month</div></div></div>
         <div class="tool-card"><div class="tool-name">Microsoft Copilot</div><div class="tool-vendor">by Microsoft</div><div class="cat-block"><div class="cat-label">Best use for</div><div class="cat-content">Teams already on M365 — summarising emails, searching across files, drafting in Word, and meeting recaps in Teams.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Strengths</div><ul class="pro-list"><li><span class="dot dot-pro">✓</span>Embedded in Teams, Outlook, Word, Excel — no new tool</li><li><span class="dot dot-pro">✓</span>Searches across your emails, files, and meetings natively</li><li><span class="dot dot-pro">✓</span>Best fit if organisation already uses Microsoft 365</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Limitations</div><ul class="con-list"><li><span class="dot dot-con">✗</span>Requires M365 Copilot licence — significant additional cost</li><li><span class="dot dot-con">✗</span>Weaker than Claude for deep document analysis</li></ul></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Integration &amp; plugins</div><div class="cat-content">Native integration with Teams, Outlook, Word, Excel, SharePoint, and Dynamics 365.</div></div><div class="tool-divider"></div><div class="cat-block"><div class="cat-label">Fee</div><div class="cat-content"><span class="fee-tag">Paid</span> &nbsp; ~$30/user/month on top of existing M365 licence</div></div></div>
+      </div>
+
+      <div class="sec-label">AI common daily use cases — where people use it right now</div>
+      <div class="daily-grid">
+
+        <div class="daily-card">
+          <div class="daily-icon">✍️</div>
+          <div class="daily-title">Writing &amp; Drafting</div>
+          <div class="daily-desc">Emails, reports, proposals, meeting summaries — write a first draft in seconds, refine from there.</div>
+          <div class="daily-tags"><span class="daily-tag">Emails</span><span class="daily-tag">Reports</span><span class="daily-tag">Summaries</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">🔍</div>
+          <div class="daily-title">Research &amp; Synthesis</div>
+          <div class="daily-desc">Paste a 50-page document, ask any question — AI reads it instantly and gives you the answer.</div>
+          <div class="daily-tags"><span class="daily-tag">Documents</span><span class="daily-tag">Contracts</span><span class="daily-tag">Policies</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">💬</div>
+          <div class="daily-title">Q&amp;A &amp; Instant Answers</div>
+          <div class="daily-desc">Ask anything in plain language — no need to Google or wait for a colleague. Get a structured answer immediately.</div>
+          <div class="daily-tags"><span class="daily-tag">Chatbot</span><span class="daily-tag">FAQ</span><span class="daily-tag">Guidance</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">📊</div>
+          <div class="daily-title">Data &amp; Comparison</div>
+          <div class="daily-desc">Paste a table or numbers — AI spots patterns, compares options, and turns raw data into insights.</div>
+          <div class="daily-tags"><span class="daily-tag">Vendor quotes</span><span class="daily-tag">Spend data</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">🌐</div>
+          <div class="daily-title">Translation &amp; Simplification</div>
+          <div class="daily-desc">Translate documents, simplify legal jargon, or rewrite technical text for a non-expert audience.</div>
+          <div class="daily-tags"><span class="daily-tag">Legal</span><span class="daily-tag">Multi-language</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">🗓️</div>
+          <div class="daily-title">Planning &amp; Structuring</div>
+          <div class="daily-desc">Give AI a goal and it builds you a plan, checklist, timeline, or agenda — structured and ready to use.</div>
+          <div class="daily-tags"><span class="daily-tag">Projects</span><span class="daily-tag">Checklists</span><span class="daily-tag">Agendas</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">💡</div>
+          <div class="daily-title">Brainstorming &amp; Ideas</div>
+          <div class="daily-desc">Stuck? Ask AI for 10 alternatives, approaches, or ideas. Use it as a thinking partner, not just a writer.</div>
+          <div class="daily-tags"><span class="daily-tag">Strategy</span><span class="daily-tag">Problem-solving</span></div>
+        </div>
+
+        <div class="daily-card">
+          <div class="daily-icon">🖥️</div>
+          <div class="daily-title">Code &amp; Automation</div>
+          <div class="daily-desc">Write Excel formulas, simple scripts, or automate repetitive tasks — no coding experience needed.</div>
+          <div class="daily-tags"><span class="daily-tag">Excel</span><span class="daily-tag">Macros</span><span class="daily-tag">Scripts</span></div>
+        </div>
+
       </div>
       <div class="sec-label">Procurement use cases — click to expand</div>
       <div class="card-grid">
@@ -531,6 +790,14 @@
         <div class="orch-arr">↓</div>
         <div class="orch-done-box">📦 Finished result delivered</div>
       </div>
+
+      <div class="sec-label">Daily life examples — orchestration you already experience</div>
+      <div class="prompt-card"><div class="prompt-scenario">🛒 &nbsp;"Do my weekly grocery shopping"</div><div class="prompt-label">What you type</div><div class="prompt-text">"Check what's running low at home, find the best prices across stores, place the order for delivery Saturday morning."</div><div class="prompt-label">What the orchestrator does — coordinates a team of agents</div><div class="agent-steps"><span class="agent-step-pill">Inventory agent checks fridge</span><span class="agent-step-pill">Price agent compares stores</span><span class="agent-step-pill">Order agent places delivery</span><span class="agent-step-pill">Calendar agent books slot</span></div></div>
+
+      <div class="prompt-card"><div class="prompt-scenario">✈️ &nbsp;"Plan my business trip to Singapore"</div><div class="prompt-label">What you type</div><div class="prompt-text">"I need to attend a 3-day conference next month. Find flights, book a hotel near the venue, get a visa checklist, and block my calendar."</div><div class="prompt-label">What the orchestrator does — all agents run in parallel</div><div class="agent-steps"><span class="agent-step-pill">Flight agent searches routes</span><span class="agent-step-pill">Hotel agent checks proximity</span><span class="agent-step-pill">Visa agent pulls requirements</span><span class="agent-step-pill">Calendar agent blocks dates</span><span class="agent-step-pill">Itinerary agent compiles everything</span></div></div>
+
+      <div class="prompt-card"><div class="prompt-scenario">🏠 &nbsp;"Help me buy a house"</div><div class="prompt-label">What you type</div><div class="prompt-text">"I have a budget of X, want 3 bedrooms near a good school, 30 mins from the city. Find options, compare them, and flag any red flags in the listings."</div><div class="prompt-label">What the orchestrator does — complex multi-step coordination</div><div class="agent-steps"><span class="agent-step-pill">Search agent finds listings</span><span class="agent-step-pill">School agent checks ratings</span><span class="agent-step-pill">Commute agent measures distance</span><span class="agent-step-pill">Risk agent flags issues</span><span class="agent-step-pill">Summary agent ranks options</span></div></div>
+
       <div class="sec-label">Procurement examples — click to expand</div>
       <div class="orch-example" onclick="toggleCard(this)"><div class="orch-ex-head"><span class="orch-ex-icon">📦</span><div><div class="orch-ex-title">End-to-end MRO bundle sourcing</div><div class="orch-ex-sub">7 PRs → 1 awarded vendor, fully automated</div></div></div><div class="orch-ex-body"><div class="mini-grid"><div class="mini-box"><div class="mini-title">🔍 Vendor agent</div><div class="mini-desc">Shortlists 5 qualified MRO vendors, checks blacklist and performance history</div></div><div class="mini-box"><div class="mini-title">📋 Event agent</div><div class="mini-desc">Builds RFQ in Coupa — line items, specs, evaluation weights, deadline</div></div><div class="mini-box"><div class="mini-title">⚖️ Scoring agent</div><div class="mini-desc">Scores all bids on price/delivery/compliance, flags outliers</div></div><div class="mini-box"><div class="mini-title">📄 Award agent</div><div class="mini-desc">Prepares award recommendation + draft PO + negotiation brief for buyer</div></div></div><p style="font-size:14px;color:var(--text2);margin-top:10px;">Buyer receives one screen: ranked vendors, scores, and a draft PO. Click approve → done.</p></div></div>
       <div class="orch-example" onclick="toggleCard(this)"><div class="orch-ex-head"><span class="orch-ex-icon">⚠️</span><div><div class="orch-ex-title">Proactive contract renewal management</div><div class="orch-ex-sub">No contracts lapse unnoticed</div></div></div><div class="orch-ex-body"><div class="mini-grid"><div class="mini-box"><div class="mini-title">📅 Expiry agent</div><div class="mini-desc">Flags contracts expiring in 30/60/90 days, cross-checks open PRs</div></div><div class="mini-box"><div class="mini-title">📊 Risk agent</div><div class="mini-desc">Scores urgency: value at risk, alternatives, re-tender lead time</div></div><div class="mini-box"><div class="mini-title">✉️ Comms agent</div><div class="mini-desc">Drafts renewal emails to vendors, routes internal requests to buyers</div></div></div><p style="font-size:14px;color:var(--text2);margin-top:10px;">🔴 KTR-2024-0033 expires in 28 days — IDR 1.2B at risk, 6 open PRs affected. Renewal email drafted.</p></div></div>
@@ -918,6 +1185,9 @@ function toggleTheme() {
     btn.textContent = '☀️';
   }
 }
+
+
+function lv1tog(el) { el.classList.toggle('open'); }
 
 </script>
 </body>
