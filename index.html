@@ -7,7 +7,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 <style>
   :root{--bg:#0e0f11;--bg2:#16181c;--bg3:#1e2026;--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.14);--text:#e8e9ec;--text2:#9499a8;--text3:#5a6070;--teal:#1D9E75;--teal-l:#5DCAA5;--teal-d:#0a2820;--teal-b:#0F6E56;--blue:#378ADD;--blue-l:#85B7EB;--blue-d:#0d1f35;--blue-b:#185FA5;--purple:#7F77DD;--purple-l:#AFA9EC;--purple-d:#1a1530;--purple-b:#534AB7;--amber:#EF9F27;--amber-l:#FAC775;--amber-d:#2a1a08;--amber-b:#854F0B;--coral:#D85A30;--coral-l:#F0997B;--coral-d:#2d1008;--red:#E24B4A}
-  :root.light{--bg:#f5f4f1;--bg2:#ffffff;--bg3:#eceae4;--border:rgba(0,0,0,0.09);--border2:rgba(0,0,0,0.16);--text:#1a1814;--text2:#5a5855;--text3:#9a9890;--teal-l:#0a6045;--teal-d:#d4f0e6;--blue-l:#185FA5;--blue-d:#daeaf8;--purple-l:#534AB7;--purple-d:#eeedfe;--amber-l:#6b3a08;--amber-d:#fdf3e3;--coral-l:#b03010;--coral-d:#fce9e2}
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{font-family:'Lato',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;font-size:15px}
@@ -177,222 +176,255 @@
   .mobile-tab.active{background:var(--teal-d);border-color:var(--teal);color:var(--teal-l)}
   @media(max-width:720px){.sidebar{display:none}.content{padding:20px 16px}.header{padding:16px}.mobile-tabs{display:flex}.sdp-grid{grid-template-columns:1fr}.sdp-col:first-child{border-right:none;border-bottom:1px solid var(--border)}}
   @media(max-width:480px){.ov-tag{display:none}.cmp-table th,.cmp-table td{padding:10px;font-size:13px}}
-  /* POLICY NOTES */
-  .policy-banner{background:#1a1f12;border:1px solid rgba(29,158,117,0.35);border-radius:10px;padding:12px 16px;margin-bottom:18px;display:flex;align-items:flex-start;gap:10px}
-  .pb-icon{font-size:16px;flex-shrink:0;margin-top:1px}
-  .pb-body{flex:1}
-  .pb-title{font-size:13px;font-weight:700;color:var(--teal-l);margin-bottom:3px}
-  .pb-text{font-size:12px;color:var(--text2);line-height:1.55}
-  .pb-action{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;color:var(--teal);background:var(--teal-d);border:1px solid rgba(29,158,117,0.4);border-radius:6px;padding:3px 9px}
-  .pb-bullets{list-style:none;margin:10px 0 4px;display:flex;flex-direction:column;gap:7px;padding:0}
-  .pb-bullets li{font-size:12px;color:var(--text2);line-height:1.5;padding-left:16px;position:relative}
-  .pb-bullets li::before{content:'→';position:absolute;left:0;color:var(--teal);font-size:11px;font-weight:700;top:0px}
-  .pb-strong{color:var(--teal-l);font-weight:700}
-  .policy-note{background:#141a10;border-top:1px solid var(--border);padding:12px 16px}
-  .pn-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--teal);margin-bottom:8px;display:flex;align-items:center;gap:6px}
-  .pn-label::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0}
-  .pn-items{display:flex;flex-direction:column;gap:6px}
-  .pn-item{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--text2);line-height:1.5}
-  .pn-num{min-width:20px;height:20px;border-radius:50%;background:var(--teal-d);color:var(--teal-l);border:1px solid var(--teal-b);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0;margin-top:1px}
-  .pn-ok{min-width:20px;height:20px;border-radius:50%;background:#0d2a1a;color:#5DCAA5;border:1px solid #0F6E56;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;margin-top:1px}
-  .pn-text{flex:1}
-  .pn-ok-text{color:#5DCAA5;font-weight:500}
-  .pn-title{color:#e8e9ec;font-weight:700}
-  .pn-action{color:#9499a8;font-size:12px;line-height:1.55;display:block;margin-top:3px}
-  .pn-bullets{list-style:none;margin-top:6px;display:flex;flex-direction:column;gap:4px;padding:0}
-  .pn-bullets li{font-size:12px;color:#9499a8;line-height:1.45;padding-left:14px;position:relative}
-  .pn-bullets li::before{content:'—';position:absolute;left:0;color:#5a6070;font-size:10px;top:1px}
-  .pn-tag{display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:6px;margin-left:5px;vertical-align:middle}
-  .tag-prep{background:var(--amber-d);color:var(--amber-l);border:1px solid rgba(239,159,39,0.4)}
-  .tag-fix{background:#1a1a2e;color:var(--purple-l);border:1px solid rgba(127,119,221,0.4)}
-  .tag-good{background:var(--teal-d);color:var(--teal-l);border:1px solid rgba(29,158,117,0.4)}
 
-  /* LIGHT MODE OVERRIDES */
-  :root.light body{background:var(--bg);color:var(--text)}
-  :root.light .header{background:#ffffff;border-bottom-color:rgba(0,0,0,0.1)}
-  :root.light .sidebar{background:#f5f4f1;border-right-color:rgba(0,0,0,0.09)}
-  :root.light .mobile-tabs{background:#ffffff}
-  :root.light .footer{color:var(--text3);border-top-color:rgba(0,0,0,0.09)}
-  :root.light .nav-btn{color:#5a5855}
-  :root.light .nav-btn:hover,:root.light .nav-btn.active{background:#eceae4;color:#1a1814}
-  :root.light .sidebar-label{color:#9a9890}
-  :root.light .section-title{color:#1a1814}
-  :root.light .section-desc{color:#5a5855}
-  :root.light .sec-label{color:#9a9890}
-  /* overview rows */
-  :root.light .ov-row.lv1{background:#daeaf8;border-color:#378ADD}
-  :root.light .ov-row.lv1 .ov-num{background:#378ADD}
-  :root.light .ov-row.lv1 .ov-title{color:#0d3a6e;font-weight:900}
-  :root.light .ov-row.lv1 .ov-desc{color:#185FA5}
-  :root.light .ov-row.lv1 .ov-tag{background:#378ADD;color:#ffffff}
-  :root.light .ov-row.lv2{background:#eeedfe;border-color:#7F77DD}
-  :root.light .ov-row.lv2 .ov-num{background:#7F77DD}
-  :root.light .ov-row.lv2 .ov-title{color:#2a2560;font-weight:900}
-  :root.light .ov-row.lv2 .ov-desc{color:#534AB7}
-  :root.light .ov-row.lv2 .ov-tag{background:#7F77DD;color:#ffffff}
-  :root.light .ov-row.lv3{background:#fdf3e3;border-color:#EF9F27}
-  :root.light .ov-row.lv3 .ov-num{background:#EF9F27}
-  :root.light .ov-row.lv3 .ov-title{color:#4a2800;font-weight:900}
-  :root.light .ov-row.lv3 .ov-desc{color:#854F0B}
-  :root.light .ov-row.lv3 .ov-tag{background:#EF9F27;color:#ffffff}
-  :root.light .ov-row.lv4{background:#d4f0e6;border-color:#1D9E75}
-  :root.light .ov-row.lv4 .ov-num{background:#1D9E75}
-  :root.light .ov-row.lv4 .ov-title{color:#062d1c;font-weight:900}
-  :root.light .ov-row.lv4 .ov-desc{color:#0F6E56}
-  :root.light .ov-row.lv4 .ov-tag{background:#1D9E75;color:#ffffff}
-  /* comparison table */
-  :root.light .cmp-wrap{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .cmp-table th{background:#eceae4;color:#1a1814;border-bottom-color:rgba(0,0,0,0.15)}
-  :root.light .cmp-table td{color:#5a5855;border-bottom-color:rgba(0,0,0,0.07)}
-  :root.light .cmp-table td:first-child{color:#1a1814}
-  :root.light .cmp-table tr:hover td{background:#f5f4f1}
-  :root.light .r-best{color:#0a6045}
-  :root.light .r-good{color:#185FA5}
-  :root.light .r-ok{color:#854F0B}
-  :root.light .r-no{color:#c0302f}
-  /* tool cards */
-  :root.light .tool-card{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .tool-name{color:#1a1814}
-  :root.light .tool-vendor{background:#eceae4;color:#5a5855}
-  :root.light .cat-label{color:#9a9890}
-  :root.light .cat-content,:root.light .pro-list li,:root.light .con-list li{color:#5a5855}
-  :root.light .dot-pro{background:#d4f0e6;color:#0a6045;border-color:#1D9E75}
-  :root.light .dot-con{background:#fce9e2;color:#9a2010;border-color:#D85A30}
-  :root.light .fee-tag{background:#fdf3e3;color:#6b3800;border-color:#EF9F27}
-  :root.light .tool-divider{background:rgba(0,0,0,0.08)}
-  /* cards */
-  :root.light .card{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .card:hover{background:#f5f4f1;border-color:rgba(0,0,0,0.18)}
-  :root.light .card.open{border-color:#1D9E75}
-  :root.light .card-title{color:#1a1814}
-  :root.light .card-sub{color:#9a9890}
-  :root.light .card-body{border-top-color:rgba(0,0,0,0.08)}
-  :root.light .card-body p{color:#5a5855}
-  :root.light .step-pill{background:#eceae4;border-color:rgba(0,0,0,0.14);color:#5a5855}
-  :root.light .step-arr{color:#9a9890}
-  /* agent cards */
-  :root.light .prompt-card{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .prompt-scenario{color:#1a1814}
-  :root.light .prompt-label{color:#9a9890}
-  :root.light .prompt-text{background:#f5f4f1;color:#1a1814;border-left-color:#1D9E75}
-  :root.light .agent-step-pill{background:#eceae4;border-color:#1D9E75;color:#0a6045}
-  :root.light .agent-card.ac-teal{background:#d4f0e6;border-color:#1D9E75}
-  :root.light .agent-card.ac-blue{background:#daeaf8;border-color:#378ADD}
-  :root.light .agent-card.ac-purple{background:#eeedfe;border-color:#7F77DD}
-  :root.light .agent-card.ac-amber{background:#fdf3e3;border-color:#EF9F27}
-  :root.light .ac-teal .agent-card-name{color:#062d1c}
-  :root.light .ac-blue .agent-card-name{color:#0d3a6e}
-  :root.light .ac-purple .agent-card-name{color:#2a2560}
-  :root.light .ac-amber .agent-card-name{color:#4a2800}
-  :root.light .agent-card-role{color:#5a5855}
-  :root.light .agent-card-body{color:#5a5855}
-  :root.light .agent-expand{color:#5a5855}
-  :root.light .ac-teal .agent-expand{border-top-color:rgba(29,158,117,.3)}
-  :root.light .ac-blue .agent-expand{border-top-color:rgba(55,138,221,.3)}
-  :root.light .ac-purple .agent-expand{border-top-color:rgba(127,119,221,.3)}
-  :root.light .ac-amber .agent-expand{border-top-color:rgba(239,159,39,.3)}
-  :root.light .ac-teal .agent-divider{background:#1D9E75}
-  :root.light .ac-blue .agent-divider{background:#378ADD}
-  :root.light .ac-purple .agent-divider{background:#7F77DD}
-  :root.light .ac-amber .agent-divider{background:#EF9F27}
-  /* orchestration */
-  :root.light .orch-wrap{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .orch-main-box{background:#d4f0e6;border-color:#1D9E75;color:#062d1c}
-  :root.light .orch-main-box .sub{color:#0a6045}
-  :root.light .orch-human-box{background:#eeedfe;border-color:#7F77DD;color:#2a2560}
-  :root.light .orch-human-box .sub{color:#534AB7}
-  :root.light .orch-done-box{background:#eceae4;border-color:#1D9E75;color:#062d1c}
-  :root.light .orch-arr{color:#9a9890}
-  :root.light .orch-worker{background:#eceae4;border-color:rgba(0,0,0,0.14);color:#1a1814}
-  :root.light .mini-box{background:#f5f4f1}
-  :root.light .mini-title{color:#1a1814}
-  :root.light .mini-desc{color:#5a5855}
-  :root.light .orch-example{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .orch-example:hover{border-color:rgba(0,0,0,0.2)}
-  :root.light .orch-example.open{border-color:#1D9E75}
-  :root.light .orch-ex-title{color:#1a1814}
-  :root.light .orch-ex-sub{color:#5a5855}
-  :root.light .orch-ex-body{border-top-color:rgba(0,0,0,0.08)}
-  :root.light .orch-ex-body *{color:#5a5855}
-  /* swimlanes */
-  :root.light .sl-pr{background:#c8eadc;border-color:#1D9E75;color:#062d1c}
-  :root.light .sl-src{background:#c5dcf5;border-color:#378ADD;color:#0d3a6e}
-  :root.light .sl-po{background:#fce8c2;border-color:#EF9F27;color:#4a2800}
-  :root.light .swimlane-steps{background:#f0eeea;border-color:rgba(0,0,0,0.12)}
-  :root.light .sl-step{background:#ffffff;border-color:rgba(0,0,0,0.12)}
-  :root.light .sl-step:hover{border-color:#1D9E75}
-  :root.light .sl-step.active{background:#d4f0e6;border-color:#1D9E75}
-  :root.light .sl-step.prio{background:#fff9ef;border-color:#EF9F27}
-  :root.light .sl-step.prio.active{background:#fce8c2}
-  :root.light .sl-subprocess{color:#5a5855}
-  :root.light .sl-step-title{color:#1a1814}
-  :root.light .sl-effort{color:#c0302f}
-  :root.light .sl-arr{color:#9a9890}
-  :root.light .sl-prio-badge{background:#fdf3e3;color:#6b3800;border-color:#EF9F27}
-  :root.light .tag-ai{background:#d4f0e6;color:#062d1c;border-color:#1D9E75}
-  :root.light .tag-human{background:#eeedfe;color:#2a2560;border-color:#7F77DD}
-  :root.light .badge-ai{background:#d4f0e6;color:#062d1c;border-color:#1D9E75}
-  :root.light .badge-human{background:#eeedfe;color:#2a2560;border-color:#7F77DD}
-  /* detail panel */
-  :root.light .step-detail-panel{background:#ffffff;border-color:rgba(0,0,0,0.1)}
-  :root.light .sdp-head{border-bottom-color:rgba(0,0,0,0.08)}
-  :root.light .sdp-title{color:#1a1814}
-  :root.light .sdp-close{color:#9a9890}
-  :root.light .sdp-close:hover{color:#1a1814}
-  :root.light .sdp-col{padding:14px 16px}
-  :root.light .sdp-col:first-child{border-right-color:rgba(0,0,0,0.08)}
-  :root.light .sdp-col-label{color:#9a9890}
-  :root.light .sdp-task-list li{color:#5a5855}
-  :root.light .sdp-task-list.manual li::before{background:#fce9e2;color:#9a2010;border-color:#D85A30}
-  :root.light .sdp-task-list.agent li::before{background:#d4f0e6;color:#0a6045;border-color:#1D9E75}
-  :root.light .sdp-footer{border-top-color:rgba(0,0,0,0.08)}
-  :root.light .sdp-badge{color:#1a1814}
-  /* policy notes */
-  :root.light .policy-banner{background:#e6f5ef;border-color:rgba(29,158,117,0.4)}
-  :root.light .pb-title{color:#0F6E56}
-  :root.light .pb-text{color:#3a3835}
-  :root.light .pb-action{background:#d4f0e6;color:#0F6E56;border-color:rgba(29,158,117,0.4)}
-  :root.light .pb-bullets li{color:#3a3835}
-  :root.light .pb-bullets li::before{color:#0F6E56}
-  :root.light .pb-strong{color:#0F6E56}
-  :root.light .policy-note{background:#f0faf6;border-top-color:rgba(0,0,0,0.07)}
-  :root.light .pn-label{color:#0F6E56}
-  :root.light .pn-label::before{background:#1D9E75}
-  :root.light .pn-num{background:#d4f0e6;color:#0a6045;border-color:#0F6E56}
-  :root.light .pn-ok{background:#d4f0e6;color:#0a6045;border-color:#0F6E56}
-  :root.light .pn-text{color:#3a3835}
-  :root.light .pn-ok-text{color:#0a6045;font-weight:500}
-  :root.light .pn-title{color:#1a1814;font-weight:700}
-  :root.light .pn-action{color:#5a5855}
-  :root.light .pn-bullets li{color:#5a5855}
-  :root.light .pn-bullets li::before{color:#9a9890}
-  :root.light .tag-prep{background:#fdf3e3;color:#6b3800;border-color:rgba(239,159,39,0.5)}
-  :root.light .tag-fix{background:#eeedfe;color:#2a2560;border-color:rgba(127,119,221,0.5)}
-  /* header title */
-  :root.light .header-title{color:#1a1814}
-  :root.light .header-sub{color:#9a9890}
-  :root.light .header-badge{background:#d4f0e6;border-color:#1D9E75}
-  /* TOGGLE BUTTON */
-  .theme-toggle{display:flex;align-items:center;gap:8px;margin-left:auto;padding:7px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--bg3);cursor:pointer;font-family:'Lato',sans-serif;font-size:13px;font-weight:700;color:var(--text2);transition:all .18s;flex-shrink:0}
-  .theme-toggle:hover{color:var(--text);border-color:var(--teal);background:var(--teal-d)}
-  .toggle-track{width:34px;height:18px;border-radius:9px;background:var(--bg);border:1.5px solid var(--border2);position:relative;transition:background .2s,border-color .2s;flex-shrink:0}
-  .toggle-thumb{width:12px;height:12px;border-radius:50%;background:var(--text3);position:absolute;top:2px;left:2px;transition:transform .2s,background .2s}
-  :root.light .toggle-track{background:#d4f0e6;border-color:var(--teal)}
-  :root.light .toggle-thumb{background:var(--teal);transform:translateX(16px)}
+  /* ══════════════════════════════════════════════════
+     SECTION 5 — Next-Gen Procurement
+     All classes prefixed s5 to avoid v8 conflicts
+  ══════════════════════════════════════════════════ */
+  #tab-s5 { padding: 0; background: #070b12; min-height: calc(100vh - 78px); position: relative; overflow: hidden; }
+  .s5scan { position: fixed; inset: 0; pointer-events: none; z-index: 1;
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 3px, rgba(0,0,0,.06) 3px, rgba(0,0,0,.06) 4px); }
+  .s5wrap { position: relative; z-index: 2; padding: 2rem 2.5rem 3rem; max-width: 1100px; }
+  /* Header */
+  .s5lbl  { font-size: 11px; letter-spacing: .16em; color: #3a5070; text-transform: uppercase; margin-bottom: .5rem; }
+  .s5ttl  { font-family: 'Lato', sans-serif; font-size: 42px; font-weight: 900; color: #e8edf4; line-height: 1; margin-bottom: .4rem; }
+  .s5sub  { font-size: 13px; color: #3a5070; margin-bottom: 0; }
+  .s5live { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #34d399; font-weight: 700; letter-spacing: .1em; }
+  .s5dot  { width: 8px; height: 8px; border-radius: 50%; background: #34d399; box-shadow: 0 0 6px #34d399; animation: s5pulse 2s ease-in-out infinite; }
+  .s5ver  { font-size: 11px; color: #2a3a50; margin-left: 6px; }
+  .s5hrow { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.8rem; }
+  @keyframes s5pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(1.4)} }
+  /* Track tabs — natural width, not stretched */
+  .s5tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 1.8rem; }
+  .s5tab  { padding: 8px 20px; border-radius: 20px; border: 1.5px solid #1e2a3a;
+    background: #0d1420; color: #3a5070; font-family: 'Lato', sans-serif;
+    font-size: 13px; font-weight: 700; cursor: pointer; transition: all .22s;
+    white-space: nowrap; text-align: center; }
+  .s5tab:hover   { border-color: var(--stc); color: var(--stc); }
+  .s5tab.s5on    { border-color: var(--stc); color: var(--stc); background: var(--stg); box-shadow: 0 0 14px var(--stg); }
+  .s5tab.s5tbd   { opacity: .4; cursor: default; }
+  /* Track */
+  .s5track { display: none; }
+  .s5track.s5on { display: block; }
+  /* Flow */
+  .s5flow-wrap { position: relative; overflow-x: auto; padding: 16px 4px 20px; scrollbar-width: none; }
+  .s5flow-wrap::-webkit-scrollbar { display: none; }
+  .s5rail { position: absolute; top: 36px; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, #1a2535 8%, #1a2535 92%, transparent); }
+  .s5flow { display: flex; align-items: flex-start; position: relative; z-index: 1; min-width: max-content; }
+  /* Connector */
+  .s5conn { width: 40px; flex-shrink: 0; display: flex; align-items: center; margin-top: 30px; }
+  .s5cl   { width: 100%; height: 2px;
+    background: repeating-linear-gradient(90deg, var(--stc) 0, var(--stc) 5px, transparent 5px, transparent 11px);
+    background-size: 200% 100%; animation: s5dash 1.8s linear infinite; }
+  @keyframes s5dash { to { background-position: -200% 0; } }
+  /* Card */
+  .s5c {
+    width: 210px; min-width: 210px; flex-shrink: 0;
+    background: #0d1420; border: 1px solid #1e2a3a;
+    border-top: 2px solid var(--stc); border-radius: 10px;
+    padding: 10px 0 16px; cursor: pointer;
+    transition: transform .2s, box-shadow .2s;
+    opacity: 0; animation: s5fi .4s ease forwards;
+    counter-reset: none;
+  }
+  .s5c:hover { transform: translateY(-4px); box-shadow: 0 8px 28px var(--stg); }
+  @keyframes s5fi { to { opacity: 1; } }
+  .s5cw { position: relative; flex-shrink: 0; width: 210px; overflow: visible; }
+  /* Star badge */
+  .s5star { position: absolute; top: -10px; right: -10px; width: 26px; height: 26px;
+    border-radius: 50%; background: #fbbf24; color: #070b12; font-size: 13px;
+    display: flex; align-items: center; justify-content: center; z-index: 10;
+    box-shadow: 0 0 10px rgba(251,191,36,.7); animation: s5sglow 2s ease-in-out infinite; }
+  @keyframes s5sglow { 0%,100%{box-shadow:0 0 8px rgba(251,191,36,.6)} 50%{box-shadow:0 0 20px rgba(251,191,36,1);transform:scale(1.1)} }
+  /* Badge */
+  .s5bw { display: flex; justify-content: center; margin-bottom: 10px; }
+  .s5b  { width: 38px; height: 38px; border-radius: 50%; background: #070b12;
+    border: 2px solid var(--stc); display: flex; align-items: center; justify-content: center;
+    font-family: 'Lato', sans-serif; font-size: 14px; font-weight: 900; color: var(--stc); position: relative; }
+  .s5b::before { content: ''; position: absolute; inset: -6px; border-radius: 50%;
+    border: 1px solid var(--stc); opacity: .25; animation: s5ring 2.5s ease-in-out infinite; }
+  @keyframes s5ring { 0%,100%{transform:scale(1);opacity:.25} 50%{transform:scale(1.3);opacity:0} }
+  /* Type badge */
+  .s5ty { display: flex; justify-content: center; margin-bottom: 5px; }
+  .s5tb { font-size: 11px; font-weight: 700; letter-spacing: .08em;
+    padding: 3px 11px; border-radius: 10px; border: 1px solid; background: rgba(0,0,0,.4); }
+  /* MVP tag */
+  .s5mvp { display: block; text-align: center; font-size: 10px; font-weight: 700;
+    color: #fbbf24; letter-spacing: .1em; margin-bottom: 3px; }
+  .s5mvp-inline { font-size: 10px; font-weight: 700; color: #fbbf24; margin-left: 4px; }
+  /* Card title */
+  .s5ct { font-family: 'Lato', sans-serif; font-size: 15px; font-weight: 900;
+    color: #e8edf4; text-align: center; padding: 0 14px 8px; line-height: 1.25; }
+  /* Items list — hidden by default */
+  .s5il { display: none; flex-direction: column; gap: 7px;
+    border-top: 1px solid #1e2a3a; padding: 12px 14px 0; margin-top: 2px; }
+  .s5c.s5open .s5il { display: flex; }
+  /* Numbered item */
+  .s5i  { display: flex; gap: 7px; align-items: flex-start; font-size: 13px; color: #4a6080; line-height: 1.5; }
+  .s5n  { font-size: 12px; font-weight: 700; color: var(--stc); flex-shrink: 0; min-width: 18px; opacity: .9; }
+  .s5t  { flex: 1; }
+  .s5note { font-size: 11px; color: #2a3a50; margin-top: 5px; padding-top: 6px;
+    border-top: 1px solid #1e2a3a; line-height: 1.5; }
+  
+  [data-theme="light"] .s5tbdc     { background: #fff; }
+  [data-theme="light"] .s5tbdl     { color: #bbc3ce; }
+  [data-theme="light"] .s5tbds     { color: #6a7080; }
+  [data-theme="light"] .s5legi     { color: #4a5060; }
+  [data-theme="light"] .s5scan     { opacity: .2; }
+
+
+  /* ── Full-width Project Details panel (below flow) ── */
+  .s5proj-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 20px; border-radius: 10px; margin-top: 1.2rem;
+    border: 1.5px dashed rgba(0,198,255,.4);
+    background: rgba(0,198,255,.04);
+    font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 700;
+    color: #00c6ff; cursor: pointer; transition: all .22s;
+  }
+  .s5proj-btn:hover { background: rgba(0,198,255,.1); border-color: #00c6ff; }
+  .s5proj-btn .s5arr { font-size: 11px; transition: transform .25s; }
+  .s5proj-btn.open .s5arr { transform: rotate(180deg); }
+
+  .s5proj-panel {
+    max-height: 0; overflow: hidden;
+    transition: max-height .4s ease, opacity .35s ease;
+    opacity: 0;
+  }
+  .s5proj-panel.open { max-height: 600px; opacity: 1; }
+  .s5proj-box {
+    margin-top: 14px; background: #070b12;
+    border: 1px solid rgba(0,198,255,.2); border-radius: 12px;
+    overflow: hidden;
+  }
+  .s5proj-head {
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 18px; border-bottom: 1px solid rgba(0,198,255,.12);
+    background: rgba(0,198,255,.06);
+  }
+  .s5proj-head-title {
+    font-family: 'Lato', sans-serif; font-size: 13px; font-weight: 900;
+    color: #00c6ff; letter-spacing: .07em; text-transform: uppercase;
+  }
+  .s5proj-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 10px; padding: 14px 16px;
+  }
+  .s5proj-tile {
+    background: #0d1420; border-radius: 10px;
+    padding: 14px 16px; border: 1px solid #1e2a3a;
+  }
+  .s5proj-key {
+    font-size: 10px; font-weight: 700; letter-spacing: .1em;
+    text-transform: uppercase; color: #3a5070; margin-bottom: 8px;
+  }
+  .s5proj-val {
+    font-size: 14px; font-weight: 700; color: #e8edf4; line-height: 1.4;
+  }
+  .s5proj-val small { font-size: 11px; color: #3a5070; font-weight: 400; display: block; margin-top: 2px; }
+  .s5proj-sum {
+    margin: 0 16px 16px; padding: 12px 16px; border-radius: 10px;
+    background: rgba(0,198,255,.05); border-left: 3px solid #00c6ff;
+    font-size: 13px; color: #4a6a80; line-height: 1.65; font-style: italic;
+  }
+  /* light mode */
+  [data-theme="light"] .s5proj-box  { background: #f7f9fc; border-color: rgba(0,198,255,.3); }
+  [data-theme="light"] .s5proj-tile { background: #fff; border-color: #dde3ec; }
+  [data-theme="light"] .s5proj-val  { color: #111; }
+  [data-theme="light"] .s5proj-key  { color: #8a909e; }
+  [data-theme="light"] .s5proj-sum  { color: #3a4a5a; background: rgba(0,198,255,.06); }
+  [data-theme="light"] .s5proj-head { background: rgba(0,198,255,.1); }
+  @media (max-width: 720px) { .s5proj-grid { grid-template-columns: repeat(2,1fr); } }
+
+
+  /* ── Section 5 footer legend ── */
+  .s5leg {
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    margin-top: 2rem; padding: 14px 20px;
+    background: #0d1420; border-radius: 10px;
+    border: 1px solid #1e2a3a;
+  }
+  .s5leg-label {
+    font-size: 11px; font-weight: 700; letter-spacing: .1em;
+    text-transform: uppercase; color: #3a5070; margin-right: 4px;
+  }
+  .s5legi {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; color: #6a8090;
+  }
+  .s5legd {
+    width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0;
+  }
+  .s5leg-star {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; color: #fbbf24;
+  }
+  [data-theme="light"] .s5leg  { background: #fff; border-color: #dde3ec; }
+  [data-theme="light"] .s5legi { color: #3a4a5a; }
+  [data-theme="light"] .s5leg-star { color: #b45309; }
+
+
+  .theme-toggle-btn {
+    position: fixed; bottom: 24px; right: 24px; z-index: 999;
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--bg2); border: 1.5px solid var(--border2);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; font-size: 18px;
+    box-shadow: 0 4px 16px rgba(0,0,0,.35);
+    transition: background .3s, transform .2s;
+  }
+  .theme-toggle-btn:hover { transform: scale(1.1); }
+  [data-theme="light"] body { background: #f5f6f8 !important; color: #111318 !important; }
+  [data-theme="light"] .header { background: #fff !important; border-color: rgba(0,0,0,0.08) !important; }
+  [data-theme="light"] .sidebar { border-color: rgba(0,0,0,0.08) !important; background: #fff !important; }
+  [data-theme="light"] .nav-btn { color: #4a5060 !important; }
+  [data-theme="light"] .nav-btn.active, [data-theme="light"] .nav-btn:hover { background: #eceef2 !important; color: #111 !important; }
+  [data-theme="light"] .mobile-tab { background: #fff !important; color: #4a5060 !important; border-color: rgba(0,0,0,.1) !important; }
+  [data-theme="light"] .mobile-tab.active { background: #1D9E75 !important; color: #fff !important; border-color: #1D9E75 !important; }
+  [data-theme="light"] .content { background: #f5f6f8 !important; }
+  [data-theme="light"] .section-title { color: #111 !important; }
+  [data-theme="light"] .section-desc { color: #4a5060 !important; }
+  [data-theme="light"] .card, [data-theme="light"] .tool-card, [data-theme="light"] .prompt-card,
+  [data-theme="light"] .orch-example, [data-theme="light"] .cmp-wrap { background: #fff !important; border-color: rgba(0,0,0,.1) !important; }
+  [data-theme="light"] .card-title, [data-theme="light"] .tool-name { color: #111 !important; }
+  [data-theme="light"] .card-body p, [data-theme="light"] .cat-content,
+  [data-theme="light"] .pro-list li, [data-theme="light"] .con-list li { color: #2a3040 !important; }
+  [data-theme="light"] .cmp-table th { background: #f0f1f4 !important; color: #111 !important; }
+  [data-theme="light"] .cmp-table td { color: #4a5060 !important; }
+  [data-theme="light"] .cmp-table tr:hover td { background: #f7f8fa !important; }
+  [data-theme="light"] .step-detail-panel { background: #f7f8fa !important; }
+  [data-theme="light"] .swimlane-steps { background: #f7f8fa !important; border-color: rgba(0,0,0,.1) !important; }
+  [data-theme="light"] .sl-step { background: #fff !important; border-color: rgba(0,0,0,.1) !important; }
+  [data-theme="light"] .sl-step-title { color: #111 !important; }
+  [data-theme="light"] .sl-subprocess { color: #4a5060 !important; }
+  [data-theme="light"] .mini-box { background: #f7f8fa !important; }
+  [data-theme="light"] .agent-card-body, [data-theme="light"] .orch-ex-sub { color: #2a3040 !important; }
+  [data-theme="light"] .prompt-text { color: #2a3040 !important; background: #f0f1f4 !important; }
+  [data-theme="light"] .sdp-task-list li { color: #2a3040 !important; }
+  [data-theme="light"] #tab-s5 { background: #f0f2f5 !important; }
+  [data-theme="light"] .s5c { background: #fff !important; border-color: rgba(0,0,0,.1) !important; }
+  [data-theme="light"] .s5ct { color: #111 !important; }
+  [data-theme="light"] .s5i  { color: #2a3050 !important; }
+  [data-theme="light"] .s5b  { background: #f0f2f5 !important; }
+  [data-theme="light"] .s5ttl { color: #111 !important; }
+  [data-theme="light"] .s5lbl, [data-theme="light"] .s5sub { color: #8a909e !important; }
+  [data-theme="light"] .s5proj-box { background: #f7f9fc !important; }
+  [data-theme="light"] .s5proj-tile { background: #fff !important; border-color: #dde3ec !important; }
+  [data-theme="light"] .s5proj-val  { color: #111 !important; }
+  [data-theme="light"] .s5leg { background: #fff !important; border-color: #dde3ec !important; }
+  [data-theme="light"] .s5legi { color: #3a4a5a !important; }
 
 </style>
 </head>
 <body>
+<button class="theme-toggle-btn" onclick="toggleTheme()" id="theme-btn" title="Toggle day/night">🌙</button>
 <header class="header">
   <div class="header-badge">🤖</div>
   <div>
     <div class="header-title">AI for Procurement — Interactive Roadmap</div>
-    <div class="header-sub">Level 1 → Level 2 → Level 3 → Level 4 MVP</div>
+    <div class="header-sub">Level 1 → Level 2 → Level 3 → Level 4 MVP → Level 5 Next-Gen</div>
   </div>
-  <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" title="Toggle light / night mode">
-    <div class="toggle-track"><div class="toggle-thumb"></div></div>
-    <span id="themeLabel">Day mode</span>
-  </button>
 </header>
 <div class="mobile-tabs">
   <button class="mobile-tab active" onclick="switchTab('overview')">Overview</button>
@@ -400,6 +432,7 @@
   <button class="mobile-tab" onclick="switchTab('agents')">2 · Agents</button>
   <button class="mobile-tab" onclick="switchTab('orch')">3 · Orchestration</button>
   <button class="mobile-tab" onclick="switchTab('mvp')">4 · MVP</button>
+  <button class="mobile-tab" onclick="switchTab('s5')">5 · Next-Gen</button>
 </div>
 <div class="main">
   <nav class="sidebar">
@@ -410,6 +443,7 @@
     <button class="nav-btn" data-color="purple" onclick="switchTab('agents')"><span class="nav-dot"></span>2 · AI agents</button>
     <button class="nav-btn" data-color="amber"  onclick="switchTab('orch')"><span class="nav-dot"></span>3 · Orchestration</button>
     <button class="nav-btn" data-color="coral"  onclick="switchTab('mvp')"><span class="nav-dot"></span>4 · Procurement MVP</button>
+    <button class="nav-btn" data-color="blue" onclick="switchTab('s5')"><span class="nav-dot"></span>5 · Next-Gen Proc</button>
   </nav>
   <main class="content">
 
@@ -510,19 +544,6 @@
     <div class="section" id="tab-mvp">
       <div class="section-title">Level 4 · Procurement MVP</div>
       <div class="section-desc">Full S2P process map — click any step to compare current manual process vs AI agent tasks.</div>
-      <div class="policy-banner">
-        <span class="pb-icon">📋</span>
-        <div class="pb-body">
-          <div class="pb-title">This roadmap is ready to build — with three things to sort first.</div>
-          <div class="pb-text">G-GCC-P-018 (AI Policy) is live from 29 April 2026. The direction and priorities are unchanged — we just need the right groundwork in place before development starts.</div>
-          <ul class="pb-bullets">
-            <li><strong class="pb-strong">Register P1, P2, P3 as AI Initiatives with Group IT</strong> — required before any Coupa or S/4 integration work begins.</li>
-            <li><strong class="pb-strong">Run a data classification check</strong> on SOCO, PO history, contracts, and bid data against G-GCC-P-016 — confirms what the AI is allowed to read.</li>
-            <li><strong class="pb-strong">Switch this roadmap's AI tool from Claude personal to Claude for Business</strong> — same capability, Group IT-approved, data stays private. Request approval this week.</li>
-          </ul>
-          <span class="pb-action">Click any step below for its specific checklist ↓</span>
-        </div>
-      </div>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;align-items:center;">
         <div style="display:flex;align-items:center;gap:5px;font-size:13px;color:var(--text2);font-weight:700;"><span style="width:10px;height:10px;border-radius:50%;background:var(--amber);display:inline-block;"></span>Priority</div>
         <div style="display:flex;align-items:center;gap:5px;font-size:13px;color:var(--text2);font-weight:700;"><span style="font-size:11px;padding:2px 8px;border-radius:6px;background:var(--teal-d);color:var(--teal-l);border:1.5px solid var(--teal);font-weight:900;">AI</span>AI step</div>
@@ -531,28 +552,13 @@
       </div>
 
       <div class="swimlane">
-        <div class="swimlane-label sl-pr">PR</div>
+        <div class="swimlane-label sl-src">Sourcing</div>
         <div class="swimlane-steps">
           <div class="sl-step" onclick="showDetail(this,1)" id="sl-1"><div class="sl-top"><span class="sl-subprocess">PR Creation</span></div><div class="sl-step-title">Guided Buying</div><div class="sl-effort">5–15 mins / item</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
           <div class="sl-arr">→</div>
           <div class="sl-step prio" onclick="showDetail(this,2)" id="sl-2"><div class="sl-top"><span class="sl-subprocess">SOCO Filter</span><span class="sl-prio-badge">P1</span></div><div class="sl-step-title">Contract &amp; Sourcing Check</div><div class="sl-effort">15–60 mins / buyer / day</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
-        </div>
-      </div>
-      <div class="step-detail-panel" id="detail-pr">
-        <div class="sdp-head"><div class="sdp-title" id="sdp-pr-title"></div><button class="sdp-close" onclick="closeDetail('pr')">✕</button></div>
-        <div class="sdp-grid"><div class="sdp-col"><div class="sdp-col-label">Current manual process</div><ul class="sdp-task-list manual" id="sdp-pr-manual"></ul></div><div class="sdp-col"><div class="sdp-col-label">AI agent tasks</div><ul class="sdp-task-list agent" id="sdp-pr-agent"></ul></div></div>
-        <div id="pn-pr"></div>
-        <div class="sdp-footer" id="sdp-pr-footer"></div>
-      </div>
-
-      <div class="swimlane" style="margin-top:6px;">
-        <div class="swimlane-label sl-src">Sourcing</div>
-        <div class="swimlane-steps">
+          <div class="sl-arr">→</div>
           <div class="sl-step" onclick="showDetail(this,3)" id="sl-3"><div class="sl-top"><span class="sl-subprocess">Event Creation</span></div><div class="sl-step-title">Sourcing Creation</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
-          <div class="sl-arr">→</div>
-          <div class="sl-step" onclick="showDetail(this,4)" id="sl-4"><div class="sl-top"><span class="sl-subprocess">Event Creation</span></div><div class="sl-step-title">Supplier Discovery</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
-          <div class="sl-arr">→</div>
-          <div class="sl-step" onclick="showDetail(this,5)" id="sl-5"><div class="sl-top"><span class="sl-subprocess">Event Creation</span></div><div class="sl-step-title">Supplier Invitation</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
           <div class="sl-arr">→</div>
           <div class="sl-step" onclick="showDetail(this,6)" id="sl-6"><div class="sl-top"><span class="sl-subprocess">Award &amp; Nego</span></div><div class="sl-step-title">Bid Evaluation</div><div class="sl-bottom"><span class="sl-tag tag-ai">AI</span></div></div>
           <div class="sl-arr">→</div>
@@ -564,7 +570,6 @@
       <div class="step-detail-panel" id="detail-src">
         <div class="sdp-head"><div class="sdp-title" id="sdp-src-title"></div><button class="sdp-close" onclick="closeDetail('src')">✕</button></div>
         <div class="sdp-grid"><div class="sdp-col"><div class="sdp-col-label">Current manual process</div><ul class="sdp-task-list manual" id="sdp-src-manual"></ul></div><div class="sdp-col"><div class="sdp-col-label">AI agent tasks</div><ul class="sdp-task-list agent" id="sdp-src-agent"></ul></div></div>
-        <div id="pn-src"></div>
         <div class="sdp-footer" id="sdp-src-footer"></div>
       </div>
 
@@ -579,8 +584,239 @@
       <div class="step-detail-panel" id="detail-po">
         <div class="sdp-head"><div class="sdp-title" id="sdp-po-title"></div><button class="sdp-close" onclick="closeDetail('po')">✕</button></div>
         <div class="sdp-grid"><div class="sdp-col"><div class="sdp-col-label">Current manual process</div><ul class="sdp-task-list manual" id="sdp-po-manual"></ul></div><div class="sdp-col"><div class="sdp-col-label">AI agent tasks</div><ul class="sdp-task-list agent" id="sdp-po-agent"></ul></div></div>
-        <div id="pn-po"></div>
         <div class="sdp-footer" id="sdp-po-footer"></div>
+      </div>
+    </div>
+
+
+    <!-- ═══ 5 · NEXT-GEN PROCUREMENT ═══ -->
+    <div class="section" id="tab-s5">
+      <div class="s5scan"></div>
+      <div class="s5wrap">
+
+        <!-- Header -->
+        <div class="s5hrow">
+          <div>
+            <div class="s5lbl">Procurement Transformation · AI Roadmap</div>
+            <div class="s5ttl">Next-Gen Procurement</div>
+            <div class="s5sub">Continuation from previous roadmap session</div>
+          </div>
+          <div style="text-align:right;padding-top:6px">
+            <div class="s5live"><span class="s5dot"></span>LIVE DRAFT<span class="s5ver">v2.0</span></div>
+          </div>
+        </div>
+
+        <!-- Track tabs -->
+        <div class="s5tabs">
+          <button class="s5tab s5on" style="--stc:#00c6ff;--stg:rgba(0,198,255,.12)" onclick="s5sw('ts',this)">Tail Spend</button>
+          <button class="s5tab"       style="--stc:#a78bfa;--stg:rgba(167,139,250,.12)" onclick="s5sw('po',this)">PO</button>
+          <button class="s5tab s5tbd" style="--stc:#34d399;--stg:rgba(52,211,153,.12)" onclick="s5sw('sa',this)">Spend Analysis <span style="font-size:10px;opacity:.6">TBD</span></button>
+          <button class="s5tab s5tbd" style="--stc:#fb7185;--stg:rgba(251,113,133,.12)" onclick="s5sw('sm',this)">SMT <span style="font-size:10px;opacity:.6">TBD</span></button>
+          <button class="s5tab s5tbd" style="--stc:#fbbf24;--stg:rgba(251,191,36,.12)" onclick="s5sw('cm',this)">CMT <span style="font-size:10px;opacity:.6">TBD</span></button>
+        </div>
+
+        <!-- TAIL SPEND -->
+        <div class="s5track s5on" id="s5ts" style="--stc:#00c6ff;--stg:rgba(0,198,255,.18)">
+          <div class="s5flow-wrap">
+            <div class="s5rail"></div>
+            <div class="s5flow">
+              <div class="s5cw">
+                <div class="s5star">★</div>
+                <div class="s5c" style="animation-delay:0.05s" data-tc="#00c6ff" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">01</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#00c6ff;border-color:#00c6ff">◆ AI</span></div>
+                <span class="s5mvp">★ MAIN MVP</span>
+                <div class="s5ct">SOCO &amp; Event</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Checking Contract <span class="s5mvp-inline">★ MVP</span></span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Checking Last POs <span class="s5mvp-inline">★ MVP</span></span></div>
+                  <div class="s5i"><span class="s5n">3.</span><span class="s5t">Checking Approved Vendor List</span></div>
+                  <div class="s5i"><span class="s5n">4.</span><span class="s5t">Create Sourcing Event</span></div>
+                  <div class="s5i"><span class="s5n">5.</span><span class="s5t">Invite Suppliers</span></div>
+
+                </div>
+              </div>
+              </div>
+              <div class="s5conn"><div class="s5cl"></div></div>
+              <div class="s5c" style="animation-delay:0.18s" data-tc="#00c6ff" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">02</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#00c6ff;border-color:#00c6ff">◆ AI</span></div>
+                
+                <div class="s5ct">Auto Negotiation</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Read target price / saving</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Follow up response from Supplier</span></div>
+                  <div class="s5i"><span class="s5n">3.</span><span class="s5t">Checking market price</span></div>
+                  <div class="s5i"><span class="s5n">4.</span><span class="s5t">Bid evaluation for award</span></div>
+                </div>
+              </div>
+              <div class="s5conn"><div class="s5cl"></div></div>
+              <div class="s5c" style="animation-delay:0.31s" data-tc="#f472b6" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">03</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#f472b6;border-color:#f472b6">◆ Human</span></div>
+                
+                <div class="s5ct">Award</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Human checking for approval submission</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Details — full width below flow -->
+          <button class="s5proj-btn" onclick="this.classList.toggle('open');document.getElementById('s5proj').classList.toggle('open')">
+            📋 SOCO AI — Project Details <span class="s5arr">▼</span>
+          </button>
+          <div class="s5proj-panel" id="s5proj">
+            <div class="s5proj-box">
+              <div class="s5proj-head">
+                <span style="font-size:18px">🚀</span>
+                <span class="s5proj-head-title">SOCO AI Filter — Project Status</span>
+              </div>
+              <div class="s5proj-grid">
+                <div class="s5proj-tile">
+                  <div class="s5proj-key">Current Status</div>
+                  <div class="s5proj-val"><span class="s5pill">⚙ In Development</span></div>
+                </div>
+                <div class="s5proj-tile">
+                  <div class="s5proj-key">Go Live Target</div>
+                  <div class="s5proj-val" style="color:#00c6ff">📅 July 2026</div>
+                </div>
+                <div class="s5proj-tile">
+                  <div class="s5proj-key">Benefit</div>
+                  <div class="s5proj-val" style="color:#5DCAA5">⚡ 15–40 mins<small>saved / buyer / day</small></div>
+                </div>
+                <div class="s5proj-tile">
+                  <div class="s5proj-key">Challenges</div>
+                  <div class="s5proj-val" style="color:#fbbf24">⚠ IT resources &amp; priority queue</div>
+                </div>
+              </div>
+              <div class="s5proj-sum">
+                Developing w/ COE &amp; IT to help filtering daily SOCO — AI reads material data, matches contracts &amp; suggests sourcing in seconds.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PO -->
+        <div class="s5track" id="s5po" style="--stc:#a78bfa;--stg:rgba(167,139,250,.18)">
+          <div class="s5flow-wrap">
+            <div class="s5rail"></div>
+            <div class="s5flow">
+              <div class="s5c" style="animation-delay:0.05s" data-tc="#00c6ff" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">01</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#00c6ff;border-color:#00c6ff">◆ AI</span></div>
+                
+                <div class="s5ct">PO Flip</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Checking Price</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Checking delivery date</span></div>
+                  <div class="s5i"><span class="s5n">3.</span><span class="s5t">Checking Instructions, etc.</span></div>
+                </div>
+              </div>
+              <div class="s5conn"><div class="s5cl"></div></div>
+              <div class="s5c" style="animation-delay:0.15s" data-tc="#f472b6" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">02</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#f472b6;border-color:#f472b6">◆ Human</span></div>
+                
+                <div class="s5ct">PO Release</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Human approval</span></div>
+                </div>
+              </div>
+              <div class="s5conn"><div class="s5cl"></div></div>
+              <div class="s5c" style="animation-delay:0.25s" data-tc="#34d399" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">03</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#34d399;border-color:#34d399">◆ AUTO</span></div>
+                
+                <div class="s5ct">PO Acknowledge</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Auto reminder</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Read and record supplier ack reply in email</span></div>
+                </div>
+              </div>
+              <div class="s5conn"><div class="s5cl"></div></div>
+              <div class="s5c" style="animation-delay:0.35s" data-tc="#00c6ff" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">04</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#00c6ff;border-color:#00c6ff">◆ AI</span></div>
+                
+                <div class="s5ct">PO Expedite</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">Auto populate PO list to be expedited</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Send expedite email</span></div>
+                  <div class="s5i"><span class="s5n">3.</span><span class="s5t">Read and record supplier expedite reply in email</span></div>
+                  <div class="s5i"><span class="s5n">4.</span><span class="s5t">Auto email expedite follow up</span></div>
+                  <div class="s5i"><span class="s5n">5.</span><span class="s5t">Summary for PO Analyst to follow up POs with issues</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPEND ANALYSIS -->
+        <div class="s5track" id="s5sa" style="--stc:#34d399;--stg:rgba(52,211,153,.18)">
+          <div class="s5flow-wrap">
+            <div class="s5rail"></div>
+            <div class="s5flow">
+              <div class="s5c" style="animation-delay:0.05s" data-tc="#34d399" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">01</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#34d399;border-color:#34d399">◆ AI</span></div>
+                <div class="s5ct">Spend Analysis</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">To be discussed</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Details to be added</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SMT -->
+        <div class="s5track" id="s5sm" style="--stc:#fb7185;--stg:rgba(251,113,133,.18)">
+          <div class="s5flow-wrap">
+            <div class="s5rail"></div>
+            <div class="s5flow">
+              <div class="s5c" style="animation-delay:0.05s" data-tc="#fb7185" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">01</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#fb7185;border-color:#fb7185">◆ AI</span></div>
+                <div class="s5ct">SMT</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">To be discussed</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Supplier doc registration validation</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CMT -->
+        <div class="s5track" id="s5cm" style="--stc:#fbbf24;--stg:rgba(251,191,36,.18)">
+          <div class="s5flow-wrap">
+            <div class="s5rail"></div>
+            <div class="s5flow">
+              <div class="s5c" style="animation-delay:0.05s" data-tc="#fbbf24" onclick="s5tog(this)">
+                <div class="s5bw"><div class="s5b">01</div></div>
+                <div class="s5ty"><span class="s5tb" style="color:#fbbf24;border-color:#fbbf24">◆ AI</span></div>
+                <div class="s5ct">CMT</div>
+                <div class="s5il">
+                  <div class="s5i"><span class="s5n">1.</span><span class="s5t">To be discussed</span></div>
+                  <div class="s5i"><span class="s5n">2.</span><span class="s5t">Contract analysis and summarize</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="s5leg">
+          <span class="s5leg-label">Legend</span>
+          <div class="s5legi"><div class="s5legd" style="background:#00c6ff"></div>AI automated</div>
+          <div class="s5legi"><div class="s5legd" style="background:#f472b6"></div>Human required</div>
+          <div class="s5legi"><div class="s5legd" style="background:#34d399"></div>Auto / Triggered</div>
+          <div class="s5leg-star"><span style="font-size:14px">★</span> Main MVP — current priority development item</div>
+        </div>
+
       </div>
     </div>
 
@@ -593,98 +829,46 @@ const AI_B='<span class="badge-ai">AI</span>';
 const HU_B='<span class="badge-human">Human</span>';
 
 const steps={
-  1:{group:'pr',title:'Guided Buying — PR Creation',
+  1:{group:'src',title:'Guided Buying — PR Creation',
      manual:['Receive item request','Consult w/ Procurement how to create the PR','Create PR'],
      agent:[{t:'User input — receive item request',h:true},{t:'Chatbot analyzes item needed and suggests PR details',h:false},{t:'Create PR',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'Buyer creates the final PR — AI only suggests. Compliant as designed.'},
-       {ok:false, tag:'prep', text:'Use an approved AI tool as the chatbot engine.',
-        bullets:['Claude personal & free ChatGPT not permitted for company data','Switch to <strong>Claude for Business</strong> (claude.ai/team) — same cost, data stays private','Request Group IT approval this week']}
-     ]},
-  2:{group:'pr',title:'Contract & Sourcing Check — SOCO Filter  ★ Priority 1',
+     tag:'AI + Human'},
+  2:{group:'src',title:'Contract & Sourcing Check — SOCO Filter  ★ Priority 1',
      manual:['Download SOCO','Check SOCO via Excel','Look up for purchasing group owner','Manual assign to purchasing group owner','Look up for available Contract','Look up for Previous PO','Grouping similar PRs / items to be 1 sourcing','Create sourcing'],
      agent:[{t:'Download SOCO and ask AI to check',h:true},{t:'Read SOCO → Material, Porg, Pgrup',h:false},{t:'Assign to right purchasing group',h:false},{t:'Read contract available',h:false},{t:'Propose contract available, then Tag PR',h:false},{t:'Read Historical PR & PO',h:false},{t:'Compile PR-Sourcing Suggestion & Prev Vendor',h:false},{t:'Create sourcing',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:false, tag:'prep', text:'Register P1 as a formal AI Initiative before any build starts.',
-        bullets:['Coupa + S/4 integration = <strong>High Complexity</strong> — formal registration required','BPO: <strong>Chief Procurement Officer</strong> (policy Appendix III)','TPO: nominated by Group IT','Approval: Head of SS & Digital Transformation → Group Review','Complete before any Coupa API scoping begins']},
-       {ok:false, tag:'prep', text:'Run a data classification check on SOCO, contracts, and PO history.',
-        bullets:['Classification level of these data types must be confirmed against <strong>G-GCC-P-016</strong>','Quick check with GCC team — takes 1–2 days','Output confirms which AI tool tier is approved to read them']},
-       {ok:false, tag:'fix', text:'Move off Claude personal immediately.',
-        bullets:['Using Claude personal for P1 scoping is a current policy breach','Switch to <strong>Claude for Business</strong> (claude.ai/team) today','No capability change — request Group IT approval this week']}
-     ]},
+     tag:'AI + Human'},
+  1:{group:'src',title:'Guided Buying — PR Creation',
+     manual:['Receive item request','Consult w/ Procurement how to create the PR','Create PR'],
+     agent:[{t:'User input — receive item request',h:true},{t:'Chatbot analyzes item needed and suggests PR details',h:false},{t:'Create PR',h:true}],
+     tag:'AI + Human'},
+  2:{group:'src',title:'Contract & Sourcing Check — SOCO Filter  ★ Priority 1',
+     manual:['Download SOCO','Check SOCO via Excel','Look up for purchasing group owner','Manual assign to purchasing group owner','Look up for available Contract','Look up for Previous PO','Grouping similar PRs / items to be 1 sourcing','Create sourcing'],
+     agent:[{t:'Download SOCO and ask AI to check',h:true},{t:'Read SOCO → Material, Porg, Pgrup',h:false},{t:'Assign to right purchasing group',h:false},{t:'Read contract available',h:false},{t:'Propose contract available, then Tag PR',h:false},{t:'Read Historical PR & PO',h:false},{t:'Compile PR-Sourcing Suggestion & Prev Vendor',h:false},{t:'Create sourcing',h:true}],
+     tag:'AI + Human'},
   3:{group:'src',title:'Sourcing Creation — Event Creation',
      manual:['Search PR number','Open PRs','Create Sourcing','Input other PRs to sourcing'],
      agent:[{t:'Take result from SOCO filter',h:false},{t:'Create sourcing event from similar PR',h:false},{t:'Check Created Event',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'Buyer checks the created event before it goes live — compliant as designed.'},
-       {ok:false, tag:'prep', text:'Bundle with P1 registration — do not register separately.',
-        bullets:['Steps 2, 3, and 4 share the same Coupa integration and project owners','One AI Initiative submission covers all three','Avoids three separate Group Review sessions']}
-     ]},
-  4:{group:'src',title:'Supplier Discovery — Event Creation',
-     manual:['Search sourcing items','Search history PO','Choose supplier'],
-     agent:[{t:'Search history PO',h:false},{t:'Suggest supplier',h:false},{t:'Choose Supplier',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'Final supplier choice stays with the buyer — compliant.'},
-       {ok:false, tag:'prep', text:'Clarify PO history data access scope with Group IT.',
-        bullets:['PO history includes supplier names, prices, and volumes — classification must be confirmed against G-GCC-P-016','List PO history as a data source in the P1 initiative registration','Group IT confirms which fields the AI may read vs. which stay masked']}
-     ]},
-  5:{group:'src',title:'Supplier Invitation — Event Creation',
-     manual:['Open sourcing event','Invite supplier'],
-     agent:[{t:'AI prepares supplier invite list',h:false},{t:'Buyer reviews and confirms list',h:true},{t:'System sends invitations',h:false}],
-     tag:'AI + Human',
-     policy:[
-       {ok:false, tag:'fix', text:'Design updated — buyer confirmation step added.',
-        bullets:['Original: AI sent invitations automatically — no human step (policy breach)','Updated: AI prepares list → buyer approves → system sends','Build this as a <strong>hard stop in Coupa</strong>, not just a documented guideline']},
-       {ok:true, text:'With the Coupa confirmation gate built in, this step is fully compliant.'}
-     ]},
+     tag:'AI + Human'},
   6:{group:'src',title:'Bid Evaluation — Award & Nego',
      manual:['Open sourcing event','Surrogate bid / Check supplier bid','Calculate lowest bid','Create scenario'],
      agent:[{t:'Review sourcing event',h:false},{t:'Create scenario in Coupa',h:false},{t:'Recommend Scenario in Coupa',h:false},{t:'Review Scenario',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'Buyer reviews the AI scenario before any award action — compliant.'},
-       {ok:false, tag:'prep', text:'Include bid pricing in the data classification check.',
-        bullets:['Live bid prices are likely your most sensitive sourcing data — confirm classification against G-GCC-P-016','Cover bid data explicitly in the P1 classification check','GCC confirms: raw figures vs. anonymised summaries for AI input','Do not connect the Coupa bid module before GCC sign-off']}
-     ]},
+     tag:'AI + Human'},
   7:{group:'src',title:'Negotiation Support — Award & Nego',
      manual:['Review bid','Calculate cost','Award'],
      agent:[{t:'Search market price',h:false},{t:'Calculate cost',h:false},{t:'Award',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'Award decision stays with the buyer — compliant.'},
-       {ok:false, tag:'prep', text:'Confirm the external market price data source is approved.',
-        bullets:['Third-party price databases are vendors under policy Sec 26','Requires NDA + data residency confirmation + no model training on our data','List the data provider in the initiative registration — Group IT will advise']}
-     ]},
+     tag:'AI + Human'},
   8:{group:'src',title:'Award Decision — Award & Nego',
      manual:['Review award outcome','Approval submission','Approval process via Coupa workflow'],
      agent:[{t:'Approval submission & approval process',h:true}],
-     tag:'Human',
-     policy:[
-       {ok:true, text:'Fully human — no AI in the award or approval loop. Compliant as designed.'},
-       {ok:true, text:'Coupa approval workflow unchanged. Nothing to do here.'}
-     ]},
+     tag:'Human'},
   9:{group:'po',title:'Purchase Order Creation — Flip to PO  ★ Priority 3',
      manual:['Search Event','Click act on award','Open PRs','Enrich PR (update supplier, Incoterm, need by date)','Submit PR to PO','Check PO in SAP','Submit PO in SAP'],
      agent:[{t:'Search Event',h:true},{t:'Act on award',h:false},{t:'Open PRs',h:false},{t:'Enrich PR (update supplier, Incoterm, need by date)',h:false},{t:'Submit PR to PO',h:false},{t:'Check PO in SAP',h:true},{t:'Submit PO in SAP',h:true}],
-     tag:'AI + Human',
-     policy:[
-       {ok:true, text:'PO check and SAP submission are human steps — compliant.'},
-       {ok:false, tag:'prep', text:'Register P1, P2, and P3 together as one initiative portfolio.',
-        bullets:['All three touch Coupa + S/4 = same High Complexity classification','One BPO (Chief Procurement Officer) + one TPO (Group IT) covers all three','One submission, one Group Review, three builds approved']}
-     ]},
+     tag:'AI + Human'},
   10:{group:'po',title:'Delivery Monitoring — Expediting  ★ Priority 2',
       manual:["Search Supplier's Response in Email","Check Supplier's Response in Excel",'Update in Excel','Upload Excel to expediting system'],
       agent:[{t:"Read Supplier's Response in Email",h:false},{t:"Check Supplier's Response in Excel",h:false},{t:'Update in Excel',h:false},{t:'Upload Excel to expediting system',h:true}],
-      tag:'AI + Human',
-      policy:[
-        {ok:true, text:'Final upload to expediting system is human-controlled — compliant.'},
-        {ok:false, tag:'prep', text:'Get Group IT sign-off on the M365 mailbox connector.',
-         bullets:['AI reading supplier emails requires M365/Exchange access — not standard Coupa','Needs separate Group IT approval before build','Add as a line item in the P1/P2/P3 initiative registration']}
-      ]}
+      tag:'AI + Human'}
 };
 
 function buildManual(id,items){const ul=document.getElementById(id);ul.innerHTML='';items.forEach((txt,i)=>{const li=document.createElement('li');li.setAttribute('data-n',i+1);li.innerHTML='<span class="li-text">'+txt+'</span>';ul.appendChild(li);});}
@@ -698,57 +882,43 @@ function showDetail(el,num){
   buildManual('sdp-'+g+'-manual',d.manual);
   buildAgent('sdp-'+g+'-agent',d.agent);
   const isHuman=d.tag==='Human';
-  let footer=document.getElementById('sdp-'+g+'-footer');
-  footer.innerHTML='<span class="sdp-badge '+(isHuman?'tag-human':'tag-ai')+'">'+d.tag+'</span>';
-  const pnEl=document.getElementById('pn-'+g);
-  if(pnEl&&d.policy&&d.policy.length){
-    let html='<div class="policy-note"><div class="pn-label">Before we build this</div><div class="pn-items">';
-    d.policy.forEach((p,i)=>{
-      if(p.ok){
-        html+='<div class="pn-item"><div class="pn-ok">✓</div><div class="pn-text pn-ok-text">'+p.text+'</div></div>';
-      } else {
-        const tagHtml=p.tag?'<span class="pn-tag tag-'+p.tag+'">'+(p.tag==='prep'?'to do':'update')+'</span>':'';
-        let bulletHtml='';
-        if(p.bullets&&p.bullets.length){
-          bulletHtml='<ul class="pn-bullets">'+(p.bullets.map(b=>'<li>'+b+'</li>').join(''))+'</ul>';
-        }
-        html+='<div class="pn-item"><div class="pn-num">'+(i+1)+'</div><div class="pn-text"><span class="pn-title">'+p.text+'</span>'+tagHtml+bulletHtml+'</div></div>';
-      }
-    });
-    html+='</div></div>';
-    pnEl.innerHTML=html;
-  }
+  document.getElementById('sdp-'+g+'-footer').innerHTML='<span class="sdp-badge '+(isHuman?'tag-human':'tag-ai')+'">'+d.tag+'</span>';
   document.querySelectorAll('.step-detail-panel').forEach(p=>p.classList.remove('visible'));
   document.getElementById('detail-'+g).classList.add('visible');
 }
 function closeDetail(g){document.getElementById('detail-'+g).classList.remove('visible');document.querySelectorAll('.sl-step').forEach(s=>s.classList.remove('active'));}
-function switchTab(id){const ids=['overview','basics','agents','orch','mvp'];document.querySelectorAll('.nav-btn').forEach((b,i)=>b.classList.toggle('active',ids[i]===id));document.querySelectorAll('.mobile-tab').forEach((b,i)=>b.classList.toggle('active',ids[i]===id));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id==='tab-'+id));}
+function switchTab(id){const ids=['overview','basics','agents','orch','mvp','s5'];document.querySelectorAll('.nav-btn').forEach((b,i)=>b.classList.toggle('active',ids[i]===id));document.querySelectorAll('.mobile-tab').forEach((b,i)=>b.classList.toggle('active',ids[i]===id));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id==='tab-'+id));}
 function toggleCard(el){el.classList.toggle('open');}
 function toggleAgent(el){el.classList.toggle('open');}
-</script>
 
-<script>
-function toggleTheme(){
-  const r=document.documentElement;
-  const isNowLight=r.classList.toggle('light');
-  const lbl=document.getElementById('themeLabel');
-  lbl.textContent=isNowLight?'Day mode':'Night mode';
-  try{localStorage.setItem('theme',isNowLight?'light':'dark')}catch(e){}
+function s5sw(id, btn) {
+  document.querySelectorAll('.s5tab').forEach(function(t){ t.classList.remove('s5on'); });
+  btn.classList.add('s5on');
+  document.querySelectorAll('.s5track').forEach(function(t){ t.classList.remove('s5on'); });
+  var tr = document.getElementById('s5' + id);
+  tr.classList.add('s5on');
+  // Force cards visible immediately
+  tr.querySelectorAll('.s5c').forEach(function(c){
+    c.style.cssText = c.style.cssText + ';animation:none;opacity:1';
+  });
 }
-(function(){
-  try{
-    const saved=localStorage.getItem('theme');
-    const isLight=saved!=='dark';
-    if(isLight){document.documentElement.classList.add('light');}
-    else{document.documentElement.classList.remove('light');}
-    // set label after DOM ready
-    window.addEventListener('DOMContentLoaded',function(){
-      const lbl=document.getElementById('themeLabel');
-      if(lbl) lbl.textContent=isLight?'Day mode':'Night mode';
-    });
-  }catch(e){document.documentElement.classList.add('light');}
-})();
-</script>
+function s5tog(card) {
+  card.classList.toggle('s5open');
+}
 
+
+function toggleTheme() {
+  var root = document.documentElement;
+  var btn  = document.getElementById('theme-btn');
+  if (root.getAttribute('data-theme') === 'light') {
+    root.removeAttribute('data-theme');
+    btn.textContent = '🌙';
+  } else {
+    root.setAttribute('data-theme', 'light');
+    btn.textContent = '☀️';
+  }
+}
+
+</script>
 </body>
 </html>
