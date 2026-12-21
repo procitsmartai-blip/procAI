@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI tools comparison for procurement, Dec 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5FD;font-family:Poppins,system-ui,sans-serif}
+.pg{background:#F4F5FD}
+.pg+.pg{border-top:1px solid #DADDEB}
+@media print{.pg{break-before:page}.pg:first-child{break-before:auto}}
+.p1 .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;background:#fff;border:1px solid #DADDEB;border-radius:14px;font-family:Poppins,system-ui,sans-serif;color:#141629}
+.p1 .t th, .p1 .t td{padding:14px;text-align:left;vertical-align:top;border-bottom:1px solid #E6E8F2;font-size:14px;line-height:1.45;font-weight:400}
+.p1 .t thead th{background:#ECEEF8;font-family:Poppins,sans-serif;font-size:16px;font-weight:700;border-bottom:2px solid #D3D6E6}
+.p1 .t tbody th{font-weight:600}
+.p1 .t tbody tr:last-child th, .p1 .t tbody tr:last-child td{border-bottom:0}
+.p1 .d{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:middle}
+.p1 .dg{position:relative;background:radial-gradient(circle at 35% 30%,#6BE39A,#1E8E4E 62%);box-shadow:0 0 3px rgba(30,142,78,.3)}
+.p1 .dg::after{content:'';position:absolute;inset:0;border-radius:50%;background:#1E8E4E;opacity:0;animation:livepulse 2s ease-out infinite}
+@keyframes livepulse{0%{transform:scale(1);opacity:.28}100%{transform:scale(2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.p1 .dg::after{animation:none}}
+.p1 .da{background:#C48A00}
+.p1 .dn{background:#8B93A7}
+.p1 .star{filter:drop-shadow(0 0 5px rgba(124,92,219,.6)) drop-shadow(0 1px 1px rgba(60,40,140,.35))}
+.p1 .nt{display:block;margin-top:6px;font-size:12px;color:#4B5160}
+.p1 .t tbody th .nt{font-weight:400;line-height:1.4}
+.p1 .ev{font-size:13px;color:#4B5160}
+.p2 .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;background:#fff;border:1px solid #DADDEB;border-radius:14px;font-family:Poppins,system-ui,sans-serif;color:#141629}
+.p2 .t th, .p2 .t td{padding:16px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #E6E8F2;font-size:14px;line-height:1.5;font-weight:400}
+.p2 .t thead th{background:#ECEEF8;font-family:Poppins,sans-serif;font-size:16px;font-weight:700;border-bottom:2px solid #D3D6E6}
+.p2 .t tbody th{font-weight:600}
+.p2 .t tbody tr:last-child th, .p2 .t tbody tr:last-child td{border-bottom:0}
+.p2 .c{display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:6px;font:600 12px/1.3 Poppins,sans-serif;background:#ECEDF3;color:#2E3347}
+.p3 .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;background:#fff;border:1px solid #DADDEB;border-radius:14px;font-family:Poppins,system-ui,sans-serif;color:#141629}
+.p3 .t th, .p3 .t td{padding:14px;text-align:left;vertical-align:top;border-bottom:1px solid #E6E8F2;font-size:14px;line-height:1.5;font-weight:400}
+.p3 .t thead th{background:#ECEEF8;font-family:Poppins,sans-serif;font-size:15px;font-weight:700;border-bottom:2px solid #D3D6E6}
+.p3 .t tbody th{font-weight:600}
+.p3 .t tbody tr:last-child th, .p3 .t tbody tr:last-child td{border-bottom:0}
+.p3 .sub{display:block;margin-top:4px;font-size:12px;font-weight:400;color:#4B5160;line-height:1.4}
+.p3 .h2{margin:8px 0 -12px;font-family:Poppins,sans-serif;font-size:26px;font-weight:700;color:#141629}
+.p3 .card{flex:1 1 0;background:#fff;border:1px solid #DADDEB;border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.5}
+.p3 .step{display:flex;gap:14px;align-items:flex-start}
+.p3 .num{flex:none;width:28px;height:28px;border-radius:50%;background:#B5502D;color:#fff;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center}
+.p3 .ct{font-weight:600}
+.p3 .mut{color:#4B5160}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:100;background:linear-gradient(135deg,#6A4FD1,#8B6FE8);padding:14px 40px;display:flex;align-items:center;gap:14px;box-shadow:0 2px 16px rgba(106,79,209,.3)">
+  <a href="index.html" style="display:inline-flex;align-items:center;gap:10px;padding:9px 24px;border-radius:10px;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);color:#fff;font-family:Poppins,system-ui,sans-serif;font-size:14px;font-weight:600;text-decoration:none;letter-spacing:.03em;transition:all .25s ease;border:1px solid rgba(255,255,255,.2)" onmouseover="this.style.background='rgba(255,255,255,.3)'" onmouseout="this.style.background='rgba(255,255,255,.18)'"><span style="font-size:1.15rem">←</span> Back to Presentation</a>
+  <span style="font-family:Poppins,sans-serif;font-size:13px;font-weight:500;color:rgba(255,255,255,.75);letter-spacing:.04em">AI 101 for Procurement · Strength Details</span>
+</div>
+<section class="pg p1">
+<div style="box-sizing:border-box;max-width:1280px;margin:0 auto;padding:48px 40px 64px;display:flex;flex-direction:column;gap:28px;font-family:Poppins,system-ui,sans-serif;color:#141629">
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:16px"><span style="display:block;width:40px;height:2px;background:#6A4FD1"></span><span style="font-family:Poppins,sans-serif;font-size:13px;font-weight:500;letter-spacing:0.2em;color:#6A4FD1">AI BRANDS · QUICK COMPARISON · DEC 2026</span></div>
+<h1 style="margin:0;font-family:Poppins,sans-serif;font-size:60px;line-height:1.05;font-weight:700;color:#141629">Strengths <span style="color:#7C5CDB">at a glance</span></h1>
+</div>
+
+<div style="background:#fff;border:1px solid #DADDEB;border-radius:14px;padding:24px 28px;display:flex;flex-direction:column;gap:16px">
+<div style="font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:0.12em;color:#4B5160">MODEL SNAPSHOT · ARTIFICIAL ANALYSIS INTELLIGENCE INDEX · MID-DEC 2026</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="display:grid;grid-template-columns:minmax(130px,200px) 1fr 40px;align-items:center;gap:16px"><span style="font-size:15px;font-weight:600">Claude Fable 5.2</span><span style="display:block;height:12px;border-radius:6px;background:#ECEEF8"><span style="display:block;width:65%;height:100%;border-radius:6px;background:#6A4FD1"></span></span><span style="font-size:20px;font-weight:700;text-align:right;color:#6A4FD1">65</span></div>
+<div style="display:grid;grid-template-columns:minmax(130px,200px) 1fr 40px;align-items:center;gap:16px"><span style="font-size:15px;font-weight:600">GPT-6.3 Astra</span><span style="display:block;height:12px;border-radius:6px;background:#ECEEF8"><span style="display:block;width:64%;height:100%;border-radius:6px;background:#8E78E6"></span></span><span style="font-size:20px;font-weight:700;text-align:right">64</span></div>
+<div style="display:grid;grid-template-columns:minmax(130px,200px) 1fr 40px;align-items:center;gap:16px"><span style="font-size:15px;font-weight:600">Gemini 4 Neon</span><span style="display:block;height:12px;border-radius:6px;background:#ECEEF8"><span style="display:block;width:62%;height:100%;border-radius:6px;background:#8E78E6"></span></span><span style="font-size:20px;font-weight:700;text-align:right">62</span></div>
+<div style="display:grid;grid-template-columns:minmax(130px,200px) 1fr 40px;align-items:center;gap:16px"><span style="font-size:15px;font-weight:600">Gemini 4 Carbon</span><span style="display:block;height:12px;border-radius:6px;background:#ECEEF8"><span style="display:block;width:60%;height:100%;border-radius:6px;background:#8E78E6"></span></span><span style="font-size:20px;font-weight:700;text-align:right">60</span></div>
+<div style="display:grid;grid-template-columns:minmax(130px,200px) 1fr 40px;align-items:center;gap:16px"><span style="font-size:15px;font-weight:600">Claude Opus 5.5</span><span style="display:block;height:12px;border-radius:6px;background:#ECEEF8"><span style="display:block;width:59%;height:100%;border-radius:6px;background:#8E78E6"></span></span><span style="font-size:20px;font-weight:700;text-align:right">59</span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px;border-top:1px solid #E6E8F2;padding-top:14px;font-size:13px;line-height:1.5;color:#4B5160"><span>Bars show the score out of 100. Gaps of a point or two are noise.</span><span>Copilot runs GPT and Claude models, so it has no score of its own.</span><span>Source: <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener" style="color:#5A3FC0;font-weight:500">Artificial Analysis LLM Leaderboard</a> (artificialanalysis.ai/leaderboards/models), best variant of each model, checked 16 Dec 2026. Scores move, so refresh before presenting.</span></div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;font-size:14px;color:#4B5160">
+<span style="display:inline-flex;align-items:center;gap:8px"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg> Leads / Native</span><span style="display:inline-flex;align-items:center;gap:8px"><span class="d dg" role="img" aria-label="Strong or available"></span> Strong / Available</span><span style="display:inline-flex;align-items:center;gap:8px"><span class="d da" role="img" aria-label="Limited or model-dependent"></span> Limited / Model-dependent</span><span style="display:inline-flex;align-items:center;gap:8px"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span> Not offered / Not verified / Untested</span>
+</div>
+
+<h2 style="margin:8px 0 -12px;font-family:Poppins,sans-serif;font-size:26px;font-weight:700">Core knowledge work</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:22%">Skill</th><th scope="col" style="width:12%;text-align:center">ChatGPT</th><th scope="col" style="width:12%;text-align:center">Claude</th><th scope="col" style="width:12%;text-align:center">Gemini</th><th scope="col" style="width:12%;text-align:center">MS Copilot</th><th scope="col" style="width:30%">Evidence</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Writing quality<span class="nt">Drafting reports, proposals and business text that reads well</span></th><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td class="ev">No objective benchmark. Judgment; the gap is mostly style. Copilot depends on the model it routes to.</td></tr>
+<tr><th scope="row">Long documents<span class="nt">Reading and summarising long files, such as a 100-page contract or tender pack</span></th><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td class="ev">All three list roughly 1M-token context. Quality at length was not benchmarked here.</td></tr>
+<tr><th scope="row">Contract review<span class="nt">Spotting risky clauses and gaps in vendor contracts</span></th><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td class="ev">Harvey legal benchmark: Claude Opus 4.7 7.1%, GPT-5.5 2.1%, Gemini 3.5 Flash 0.8% (older models). Claude leads, but all are low, so human review is required.</td></tr>
+<tr><th scope="row">Vendor comparison and analysis<span class="nt">Putting quotations or vendors side by side and drawing a conclusion</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td class="ev">Untested. No benchmark found; rate it by running each tool on your own vendor data.</td></tr>
+<tr><th scope="row">Email and comms<span class="nt">Drafting and replying to emails and messages</span></th><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td class="ev">Judgment. Copilot is native in Outlook; its edge is integration, not writing.</td></tr>
+<tr><th scope="row">Pushback on wrong premises<span class="nt">Telling you when your assumption is wrong, instead of just agreeing</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d da" role="img" aria-label="Limited or model-dependent"></span></td><td class="ev">Benchmarks disagree: GPT-6 Astra scored lowest on one 2026 test, Claude led others (older models). Copilot inherits its model.</td></tr>
+<tr><th scope="row">Agentic coding<span class="nt">Writing and fixing software code by itself across many steps</span></th><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td class="ev">Terminal-Bench 4.1: GPT-6.3 67.3% (OpenAI-reported), Opus 5.5 65.8% (roundup). Near tie. Copilot via GitHub Copilot.</td></tr>
+<tr><th scope="row">Long-running agents<span class="nt">Working through a multi-step task for hours on its own while you do other things</span></th><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td class="ev">ChatGPT persistent mode, Claude Cowork, Gemini Spark, Copilot Cowork. Maturity was not compared.</td></tr>
+</tbody>
+</table>
+
+<h2 style="margin:20px 0 -12px;font-family:Poppins,sans-serif;font-size:26px;font-weight:700">Fit with your stack</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:22%">Area</th><th scope="col" style="width:12%;text-align:center">ChatGPT</th><th scope="col" style="width:12%;text-align:center">Claude</th><th scope="col" style="width:12%;text-align:center">Gemini</th><th scope="col" style="width:12%;text-align:center">MS Copilot</th><th scope="col" style="width:30%">Evidence</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Microsoft 365<span class="nt">Works with your Word, Excel, Outlook and Teams files and mail</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td class="ev">Claude's connector (SharePoint, OneDrive, Outlook, Teams) is confirmed on its help pages. ChatGPT's was not checked. Gemini is not native.</td></tr>
+<tr><th scope="row">Google Workspace<span class="nt">Works with your Gmail, Drive, Docs and Sheets</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td class="ev">Gemini is built into Workspace; Claude has Gmail and Drive connectors. ChatGPT not checked.</td></tr>
+<tr><th scope="row">SAP and Coupa<span class="nt">Connects to your purchasing and ERP systems</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td class="ev">Coupa opens to outside AI agents over MCP and names Copilot. The others were not verified; confirm with your Coupa team.</td></tr>
+<tr><th scope="row">Data governance and residency<span class="nt">Who can see your data, where it is stored, and whether it trains the model</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td class="ev">Not assessed. Add before the meeting: admin controls, data residency, training-on-data terms.</td></tr>
+<tr><th scope="row">List price per user per month<span class="nt">What one user pays each month at list price</span></th><td style="text-align:center">$20 Plus<span class="nt">Business about $20 to $25</span></td><td style="text-align:center">$20 Pro<span class="nt">Team: get a quote</span></td><td style="text-align:center">$19.99 AI Pro<span class="nt">$4.99 AI Plus</span></td><td style="text-align:center">$30 (300+ seats)<span class="nt">$18 to $21 for smaller orgs</span></td><td class="ev">Individual list prices. Copilot adds usage billing for advanced AI. Get business quotes.</td></tr>
+</tbody>
+</table>
+
+<h2 style="margin:20px 0 -12px;font-family:Poppins,sans-serif;font-size:26px;font-weight:700">Creative and media</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:22%">Skill</th><th scope="col" style="width:12%;text-align:center">ChatGPT</th><th scope="col" style="width:12%;text-align:center">Claude</th><th scope="col" style="width:12%;text-align:center">Gemini</th><th scope="col" style="width:12%;text-align:center">MS Copilot</th><th scope="col" style="width:30%">Evidence</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Image generation<span class="nt">Creating pictures and illustrations from a text prompt</span></th><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td class="ev">eWeek 2026 rankings: Gemini's Nano Banana Pro best overall; ChatGPT has GPT Image 2; Midjourney leads on taste. Claude makes vector SVG only.</td></tr>
+<tr><th scope="row">Slides and layout design<span class="nt">Building presentation decks and page layouts</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><svg class="star" role="img" aria-label="Leads or native" width="32" height="32" viewBox="-2 -4 30 30" style="vertical-align:middle"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#6A4FD1" stroke="#5A3FC0" stroke-width="1.4" stroke-linejoin="round"></path><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" fill="#B7A4F7" opacity=".85" transform="translate(12 11.6) scale(.5) translate(-12 -11.6)"></path><path d="M23.5-3l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="#9D86F0"></path><path d="M2 17.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#9D86F0"></path></svg></td><td class="ev">Claude Design and Slides, Gemini via NotebookLM, Copilot native in PowerPoint. Output quality was not compared.</td></tr>
+<tr><th scope="row">Video<span class="nt">Creating short video clips from a text prompt</span></th><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td style="text-align:center"><span class="d dg" role="img" aria-label="Strong or available"></span></td><td style="text-align:center"><span class="d dn" role="img" aria-label="Not offered, not verified or untested"></span></td><td class="ev">OpenAI ended the Sora API on Sep 24, 2026. Gemini has Veo and Omni. Specialists (Kling, Seedance, Runway) are on page 2.</td></tr>
+</tbody>
+</table>
+
+<div style="font-size:13px;line-height:1.5;color:#4B5160;border-top:1px solid #DADDEB;padding-top:16px">Ratings are judgment unless the Evidence column cites a test. Benchmarks change fast, so treat this as a December 2026 snapshot. No single tool wins everything: pick one to start, learn its strengths, then expand.</div>
+
+</div>
+</section>
+<section class="pg p2">
+<div style="box-sizing:border-box;max-width:1280px;margin:0 auto;padding:48px 40px 64px;display:flex;flex-direction:column;gap:28px;font-family:Poppins,system-ui,sans-serif;color:#141629">
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:16px"><span style="display:block;width:40px;height:2px;background:#6A4FD1"></span><span style="font-family:Poppins,sans-serif;font-size:13px;font-weight:500;letter-spacing:0.2em;color:#6A4FD1">PAGE 2 · BEYOND THE BIG FOUR</span></div>
+<h1 style="margin:0;font-family:Poppins,sans-serif;font-size:52px;line-height:1.08;font-weight:700;color:#141629">Specialists <span style="color:#7C5CDB">and embedded AI</span></h1>
+<div style="font-size:16px;line-height:1.5;color:#4B5160;max-width:860px">Tools that beat the general assistants at one job, or that live inside the system where the work happens. None of these is a company-wide assistant.</div>
+</div>
+
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:18%">Area</th><th scope="col" style="width:30%">Tools to know</th><th scope="col" style="width:52%">What to know</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Procurement-embedded AI</th><td><span class="c">Coupa Navi</span><span class="c">SAP Joule (Ariba)</span></td><td>Lives in the system of record. Coupa reports 500+ customers running Navi agents, 50+ prebuilt agents, requisition cycles up to 50% shorter and sourcing up to 40% faster (vendor-reported). SAP is rolling out Joule agents for purchasing and intake in Ariba.</td></tr>
+<tr><th scope="row">Video</th><td><span class="c">Kling 4.0</span><span class="c">Seedance 2.5</span><span class="c">Gemini Omni</span><span class="c">Veo</span><span class="c">Runway</span></td><td>No single winner; it depends on the job. Kling 4.0 makes 30-second clips with audio and lip sync, but its enterprise API is still pending. Its contracting party stores data in Singapore, and one review says public-app inputs may be used to refine models. Treat these as creative tools with their own governance check.</td></tr>
+<tr><th scope="row">Images</th><td><span class="c">Nano Banana Pro</span><span class="c">GPT Image 2</span><span class="c">Midjourney</span></td><td>Nano Banana Pro is rated best overall in eWeek's 2026 rankings. Midjourney is still the pick for visual taste.</td></tr>
+<tr><th scope="row">Cited research</th><td><span class="c">Perplexity</span></td><td>A candidate for sourced answers. Its current standing was not verified.</td></tr>
+<tr><th scope="row">Low-cost, self-hostable models</th><td><span class="c">Kimi K3.1 Pro</span><span class="c">DeepSeek V4.1 Flash</span><span class="c">MiniMax-M4</span><span class="c">Qwen4-Max (API only)</span></td><td>Kimi K3.1 Pro and MiniMax-M4 score 47 on the index, against 59 to 65 at the frontier, at a fraction of the cost. Whether Chinese-origin models are allowed is a policy decision, not a quality one.</td></tr>
+<tr><th scope="row">Meta</th><td><span class="c">Muse Wonder</span><span class="c">Muse Code</span></td><td>Launched Oct 12 and scores 50 on the index (Muse Wonder Full), mid-pack and well behind the 59 to 65 frontier. Reached through the Meta Model API and Muse Code. It leans consumer and developer, and reviewers flag an enterprise trust gap. Muse Spark is closed, not open-weight. Meta says a confidential agent version is coming. Not a column yet.</td></tr>
+<tr><th scope="row">Watch list</th><td><span class="c">Grok 4.7 (xAI)</span></td><td>Scored 46 at launch and is absent from the index's top 12, priced low at $2 input and $6 output per million tokens. Grok 4.8 is delayed with no official date, and Musk himself says it is "not as good" as Opus 5.5. Grok 5 is undated. Grok 4.5 was not available in the EU at launch, so check regional availability. Not a column until it closes the gap.</td></tr>
+</tbody>
+</table>
+
+<div style="font-size:13px;line-height:1.5;color:#4B5160;border-top:1px solid #DADDEB;padding-top:16px">Snapshot as of December 2026. Vendor-reported figures are marked as such; verify before quoting them to leadership.</div>
+
+</div>
+</section>
+<section class="pg p3">
+<div style="box-sizing:border-box;max-width:1280px;margin:0 auto;padding:48px 40px 64px;display:flex;flex-direction:column;gap:28px;font-family:Poppins,system-ui,sans-serif;color:#141629">
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:16px"><span style="display:block;width:40px;height:2px;background:#D97757"></span><span style="font-family:Poppins,sans-serif;font-size:13px;font-weight:500;letter-spacing:0.2em;color:#B5502D">PAGE 3 · CLAUDE DRILL-DOWN · DEC 2026</span></div>
+<h1 style="margin:0;font-family:Poppins,sans-serif;font-size:52px;line-height:1.08;font-weight:700;color:#141629">Working <span style="color:#D97757">with Claude</span></h1>
+<div style="font-size:16px;line-height:1.5;color:#4B5160;max-width:900px">What it is, which model does what, what it can do beyond chat, and how a team starts.</div>
+</div>
+
+<div style="background:#fff;border:1px solid #DADDEB;border-radius:14px;padding:20px 24px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.55">
+<div><b>What it is.</b> Claude is an AI assistant made by Anthropic. In chat it reads documents, drafts, analyses and answers questions. With Cowork it takes a multi-step task, works on it in the cloud while you do something else, and returns finished files you can edit.</div>
+<div class="mut" style="font-size:13px"><b>Disclosure:</b> this page was written by Claude, so it has a built-in bias. Prices and plan terms come from Anthropic's own pages and the scores from the independent Artificial Analysis leaderboard. Check the caveats before you present.</div>
+</div>
+
+<h2 class="h2">Which model does what</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:15%">Model</th><th scope="col" style="width:25%">Best for</th><th scope="col" style="width:9%">Speed</th><th scope="col" style="width:11%">Default effort</th><th scope="col" style="width:13%">API price per 1M tokens (in / out)</th><th scope="col" style="width:27%">Pick it when</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Claude Fable 5.2<span class="sub">Top of the range. Ranked #1 on the Artificial Analysis index (65).</span></th><td>Demanding reasoning, deep research and long-running agent work</td><td>Moderate</td><td>High</td><td>$8 / $40</td><td>The hardest, highest-value work, or when Opus falls short. It uses the most of your usage allowance.</td></tr>
+<tr><th scope="row">Claude Opus 5.5<span class="sub">Index score 59.</span></th><td>Long-running agentic coding and knowledge work: research, writing, analysis, multi-step tasks</td><td>Moderate</td><td>Medium</td><td>$4 / $20</td><td>Anthropic's recommended starting point for most workloads, and a strong default for most roles.</td></tr>
+<tr><th scope="row">Claude Sonnet 5.5</th><td>The best mix of speed and intelligence: everyday writing, analysis and Q&amp;A</td><td>Fast</td><td>High</td><td>$2 / $10</td><td>Routine work and groups doing high-volume, simpler tasks.</td></tr>
+<tr><th scope="row">Claude Haiku 5.5</th><td>High-volume, latency-sensitive jobs: classification, extraction and routing</td><td>Fastest</td><td>Medium</td><td>From $0.10 / $0.50</td><td>Simple lookups and bulk automation, such as tagging thousands of PO lines.</td></tr>
+</tbody>
+</table>
+<div style="font-size:13px;line-height:1.5;color:#4B5160;margin-top:-14px">API prices matter for automation. Staff using the apps pay per seat (plans table below), not per token. A common pattern is to plan with a stronger model and execute with a lighter one.</div>
+<div style="background:#fff;border:1px solid #DADDEB;border-radius:14px;padding:18px 24px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.5">
+<div><b>What "effort" means.</b> It is a dial on a single model: how much Claude thinks, how many steps it takes and how many tokens it uses before answering. Higher effort gives more thorough answers but is slower and uses up your usage limit faster. Anthropic says tuning effort is often a better lever than switching models.</div>
+<div class="mut"><b>Low and Medium</b> suit routine work and stretch your usage. <b>High</b> is the best balance of quality and speed. <b>Extra high</b> is for long-running coding and agent tasks. <b>Max</b> is for the hardest problems only, with diminishing returns and a tendency to overthink. In the Claude apps, people pick the model and effort in their settings.</div>
+</div>
+
+<h2 class="h2">What it can do beyond chat</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:18%">Feature</th><th scope="col" style="width:42%">What it does</th><th scope="col" style="width:40%">Where it could help procurement (to test, not proven)</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Cowork</th><td>Describe an outcome, step away and come back to finished work: formatted documents, organised files, synthesised research. It runs in the cloud, supports scheduled tasks, and works across desktop, web and mobile.</td><td>Turn four vendor quotations into one comparison sheet. Run a weekly report on a schedule.</td></tr>
+<tr><th scope="row">Skills</th><td>A skill is a reusable playbook, a folder of instructions and files, that teaches Claude how you want one kind of task done. Claude loads it when a task matches. On Enterprise, owners can provision skills for everyone.</td><td>Your quotation scoring rules, your contract clause positions, your report template. Written once, used by the whole team.</td></tr>
+<tr><th scope="row">Claude Design, Slides and Docs</th><td>Design builds designs, prototypes, one-pagers and microsites by conversation, with on-canvas editing. Slides builds decks that export to PowerPoint. Docs makes documents a team can comment on. A design system keeps output on brand.</td><td>Leadership decks and one-pagers on your template. This three-page comparison was built in Claude Design.</td></tr>
+<tr><th scope="row">Connectors and Microsoft 365</th><td>Connect Claude to the apps where the work lives, including SharePoint, OneDrive, Outlook and Teams. On Team and Enterprise, admins control which connectors are available.</td><td>Read quotations from a shared folder instead of uploading them by hand. Whether it can reach Coupa and SAP needs confirming with your Coupa and SAP teams.</td></tr>
+<tr><th scope="row">Projects and memory</th><td>Projects keep documents and instructions together for ongoing work. Memory carries preferences across conversations.</td><td>One Project per category or negotiation, with its documents and rules attached.</td></tr>
+<tr><th scope="row">Claude Code and Claude in Chrome</th><td>Claude Code is the agent for engineers' terminals, IDEs and repos. Claude in Chrome works on web pages in your browser.</td><td>Mostly for IT and digital teams, for example building a small converter tool or automating a portal check.</td></tr>
+</tbody>
+</table>
+
+<h2 class="h2">How to work with Claude</h2>
+<div style="display:flex;gap:24px;align-items:stretch">
+<div class="card">
+<div class="step"><span class="num" aria-hidden="true">1</span><div><span class="ct">Brief it like a new colleague.</span> <span class="mut">Say the goal, the audience, the constraints and attach the documents. A vague ask gets a generic answer.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true">2</span><div><span class="ct">Put the repeatable parts into Projects and Skills.</span> <span class="mut">Context that stays the same goes in a Project. A process you repeat goes in a Skill.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true">3</span><div><span class="ct">Match the model to the task.</span> <span class="mut">Start on Opus, drop to Sonnet for routine work, and use Fable only for the hardest problems.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true">4</span><div><span class="ct">Hand over whole tasks, then review the file.</span> <span class="mut">Give Cowork the outcome and check the finished result, not each step.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true">5</span><div><span class="ct">Keep a person accountable.</span> <span class="mut">Ask for sources and for what it was unsure of. A human signs off on contracts, numbers and anything external.</span></div></div>
+</div>
+<div class="card">
+<div style="font-weight:700;font-size:16px">Where it falls short</div>
+<div class="step"><span class="num" aria-hidden="true" style="background:#C48A00">!</span><div><span class="ct">Contract review is not reliable alone.</span> <span class="mut">Claude led the Harvey legal benchmark on older models, but every tool scored very low. Treat it as a first pass.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true" style="background:#C48A00">!</span><div><span class="ct">No image or video generation.</span> <span class="mut">It makes layouts and vector graphics, not photos or video. Gemini and specialist tools lead there (pages 1 and 2).</span></div></div>
+<div class="step"><span class="num" aria-hidden="true" style="background:#C48A00">!</span><div><span class="ct">It can be wrong with confidence.</span> <span class="mut">Verify figures, dates and quoted terms against the source before they leave your desk.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true" style="background:#C48A00">!</span><div><span class="ct">Usage limits apply.</span> <span class="mut">Seats have session and weekly limits, and the strongest models use the allowance fastest. Admins can buy extra credits.</span></div></div>
+<div class="step"><span class="num" aria-hidden="true" style="background:#C48A00">!</span><div><span class="ct">Not yet tested for your work.</span> <span class="mut">Vendor comparison and SAP or Coupa fit were not benchmarked. Run a pilot on your own data.</span></div></div>
+</div>
+</div>
+
+<h2 class="h2">Plans, data and what to confirm</h2>
+<table class="t">
+<thead>
+<tr><th scope="col" style="width:14%">Topic</th><th scope="col" style="width:15%">Fee, billed monthly</th><th scope="col" style="width:15%">Fee, billed yearly</th><th scope="col" style="width:32%">What Anthropic publishes</th><th scope="col" style="width:24%">Confirm before committing</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Team plan</th><td><b>Standard $25</b> per seat per month<span class="sub">$300 per seat a year</span><b style="display:block;margin-top:8px">Premium $100</b> per seat per month<span class="sub">$1,200 per seat a year</span></td><td><b>Standard $20</b> per seat per month<span class="sub">$240 per seat a year</span><b style="display:block;margin-top:8px">Premium $100</b> per seat per month<span class="sub">$1,200 per seat a year</span></td><td>For teams of 2 to 150. Standard seat $20 per month billed annually, or $25 billed monthly. Premium seat with 5x the usage is $100 per month. Includes Claude Code, Design, Slides, Docs, Microsoft 365 and enterprise search.</td><td>Whether your headcount fits, and how many people need the premium seat.</td></tr>
+<tr><th scope="row">Enterprise plan</th><td><b>Quote only</b><span class="sub">No public monthly fee</span></td><td><b>Quote only</b><span class="sub">Billed annually, priced by sales</span></td><td>Everything in Team plus SCIM, audit logs, custom data retention and role-based access. Billed annually, with a tailored quote from sales.</td><td>The quote, and which features your admins switch on, such as Cowork and Design.</td></tr>
+<tr><th scope="row">Your data</th><td colspan="2" class="mut">Included in the plan</td><td>On Team and Enterprise, your conversations, files and connected data are not used to train models by default.</td><td>Retention settings and data residency. Not assessed here: ask Anthropic and your legal team.</td></tr>
+<tr><th scope="row">Security</th><td colspan="2" class="mut">Included in Enterprise</td><td>SSO and SAML with domain capture, SOC 2, ISO 27001, GDPR and CCPA compliance, a Compliance API and usage analytics are listed for Enterprise.</td><td>Request the audit reports from Anthropic's Trust Center and have your security team review them.</td></tr>
+</tbody>
+</table>
+
+<div style="font-size:13px;line-height:1.5;color:#4B5160;border-top:1px solid #DADDEB;padding-top:16px">Snapshot as of December 2026. Sources: Anthropic model docs (platform.claude.com/docs/en/models/overview), Claude pricing (claude.com/pricing), Claude support articles on skills, Cowork, Design and the Enterprise plan, and the Artificial Analysis leaderboard. Plans and prices change; confirm on the vendor's page.</div>
+
+</div>
+</section>
+</body>
+</html>
